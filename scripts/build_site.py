@@ -9,3 +9,6 @@ assert '__DATA__' not in h
 shutil.copytree(P/'data',P/'dist/data',dirs_exist_ok=True)
 shutil.copytree(P/'assets',P/'dist/assets',dirs_exist_ok=True)
 print('Built index.html:',len(h.encode()),'bytes')
+b=(P/'board.template.html').read_text()
+for k,v in {'CSS':(P/'style.css').read_text(),'DATA':(P/'data/schedule.json').read_text().replace('</','<\\/'),'ENGINE':(P/'engine.js').read_text(),'BOARD':(P/'board.js').read_text()}.items():b=b.replace('__'+k+'__',v)
+(P/'board.html').write_text(b);(P/'dist/board.html').write_text(b)
