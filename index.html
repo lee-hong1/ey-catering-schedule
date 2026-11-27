@@ -16,6 +16,10 @@
 @media screen and (max-width:760px){.date-tools>.select-label{white-space:normal}.date-tools>.select-label select{display:block;width:100%;max-width:none}.table-caption>div>span{font-size:12px}.detail-list{max-height:none;overflow:visible}}
 
 .browse-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:28px}.browse-bar>div{display:flex;gap:8px}.browse-bar button{min-height:44px;font-size:13px;padding:10px 14px}.browse-bar>span{font-size:12px;color:var(--muted);margin-left:auto}@media(max-width:760px){.browse-bar{gap:10px;margin-bottom:24px}.browse-bar>div{width:100%;gap:6px}.browse-bar>div button{flex:1;padding:10px 5px;font-size:12px}.browse-bar>span{margin-left:0;font-size:12px}.browse-bar #ey-complete{width:100%;font-size:14px}}@media print{.browse-bar{display:none}}
+
+/* Keep former Asiana numbers distinct beneath converted KE flight numbers. */
+.flight-button + .flight-old{display:block;color:#a43d60;font-size:11px;font-weight:600;line-height:1.6;letter-spacing:.02em;margin-top:4px}
+@media screen and (max-width:760px){.table-area .flight-button + .flight-old{font-size:13px;color:#a43d60;margin-top:3px}}
 </style></head><body>
 <a class="skip" href="#workspace">스케줄로 바로 가기</a>
 <header class="global-nav"><a class="brand" href="#home" aria-label="Flight Deck 홈"><span class="brand-symbol" aria-hidden="true">✦</span>FLIGHT<span class="brand-light">DECK</span><span class="brand-line"></span><small>CATERING OPERATIONS</small></a><nav><a href="#workspace" data-open="all">전체 작업편</a><a href="#workspace" data-open="daily">요일별 작업편</a><button class="nav-action" data-open="daily">스케줄 열기</button></nav></header>
