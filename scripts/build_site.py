@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,shutil
+P=Path(__file__).resolve().parents[1]
+h=(P/'index.template.html').read_text()
+for k,v in {'CSS':(P/'style.css').read_text(),'DATA':(P/'data/schedule.json').read_text().replace('</','<\\/'),'ENGINE':(P/'engine.js').read_text(),'APP':(P/'app.js').read_text()}.items():h=h.replace('__'+k+'__',v)
+assert '__DATA__' not in h
+(P/'index.html').write_text(h)
+(P/'dist').mkdir(exist_ok=True);(P/'dist/index.html').write_text(h)
+shutil.copytree(P/'data',P/'dist/data',dirs_exist_ok=True)
+shutil.copytree(P/'assets',P/'dist/assets',dirs_exist_ok=True)
+print('Built index.html:',len(h.encode()),'bytes')

@@ -1,0 +1,13 @@
+name: Validate schedule
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/schedule.test.cjs
+      - run: python3 scripts/build_site.py
+      - run: git diff --exit-code -- index.html

@@ -1,0 +1,215 @@
+﻿클래스,조,기존 편명,통합 KE 편명,도시,공항,권역,작업 기준 STD,출발일 가산,날짜 기준,적용 시작,적용 끝,요일 숫자 (1월~7일),요일,비운항 날짜,근거 URL
+EY,7시 (한식),017,KE017,로스앤젤레스,LAX,미주,1430,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_17
+EY,7시 (한식),017,KE017,로스앤젤레스,LAX,미주,1430,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_17
+EY,7시 (한식),023,KE023,샌프란시스코,SFO,미주,1600,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_23
+EY,7시 (한식),041,KE041,시애틀,SEA,미주,1610,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_41
+EY,7시 (한식),651,KE651,방콕,BKK,동남아시아,1720,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_651
+EY,7시 (한식),071,KE071,밴쿠버,YVR,미주,1815,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-YVR/
+EY,7시 (한식),411,KE411,오클랜드,AKL,대양주,1825,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_411
+EY,7시 (한식),475,KE475,호치민,SGN,동남아시아,1850,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_475
+EY,7시 (한식),653,KE653,방콕,BKK,동남아시아,1905,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_653
+EY,7시 (한식),OZ735,KE477,호치민,SGN,동남아시아,1925,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (한식),011,KE011,로스앤젤레스,LAX,미주,1940,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_11
+EY,7시 (한식),407,KE407,브리즈번,BNE,대양주,1940,0,outbound,2026-12-04,2027-03-27,1356,월·수·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-BNE/
+EY,7시 (한식),OZ601,KE403,시드니,SYD,대양주,2000,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (한식),479,KE479,호치민,SGN,동남아시아,2005,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_479
+EY,7시 (한식),005,KE005,라스베이거스,LAS,미주,2100,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_5
+EY,7시 (한식),OZ212,KE027,샌프란시스코,SFO,미주,2100,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (한식),OZ224,KE087,뉴욕,JFK,미주,2105,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,"2026-12-15,2026-12-16",https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (한식),OZ272,KE047,시애틀,SEA,미주,2120,0,outbound,2026-12-04,2026-12-16,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202609070002530398
+EY,7시 (한식),OZ272,KE047,시애틀,SEA,미주,2120,0,outbound,2026-12-17,2027-03-27,12457,월·화·목·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-SEA/
+EY,7시 (동남아 1),OZ106,KE715,도쿄 나리타,NRT,일본,1535,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),OZ761,KE435,자카르타,CGK,동남아시아,1540,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),431,KE431,발리,DPS,동남아시아,1620,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_431
+EY,7시 (동남아 1),OZ751,KE641,싱가포르,SIN,동남아시아,1620,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),427,KE427,쿠알라룸푸르,KUL,동남아시아,1640,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KUL/
+EY,7시 (동남아 1),677,KE677,푸껫,HKT,동남아시아,1645,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_677
+EY,7시 (동남아 1),713,KE713,도쿄 나리타,NRT,일본,1655,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_713
+EY,7시 (동남아 1),433,KE433,발리,DPS,동남아시아,1750,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_433
+EY,7시 (동남아 1),OZ108,KE717,도쿄 나리타,NRT,일본,1800,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),645,KE645,싱가포르,SIN,동남아시아,1835,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_645
+EY,7시 (동남아 1),601,KE601,세부,CEB,동남아시아,1845,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-CEB/
+EY,7시 (동남아 1),623,KE623,마닐라,MNL,동남아시아,1855,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_623
+EY,7시 (동남아 1),705,KE705,도쿄 나리타,NRT,일본,1855,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_705
+EY,7시 (동남아 1),OZ703,KE629,마닐라,MNL,동남아시아,1920,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),659,KE659,방콕,BKK,동남아시아,2015,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_659
+EY,7시 (동남아 1),751,KE751,도쿄 하네다,HND,일본,2040,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_751
+EY,7시 (동남아 1),OZ178,KE755,도쿄 하네다,HND,일본,2130,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),OZ707,KE605,클락,CRK,동남아시아,2205,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 1),647,KE647,싱가포르,SIN,동남아시아,2315,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_647
+EY,7시 (동남아 2),725,KE725,오사카 간사이,KIX,일본,1510,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KIX/
+EY,7시 (동남아 2),OZ124,KE747,나고야,NGO,일본,1535,0,outbound,2026-12-04,2026-12-16,134567,월·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),OZ124,KE747,나고야,NGO,일본,1535,0,outbound,2026-12-17,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),2173,KE2173,고베,UKB,일본,1550,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-UKB/
+EY,7시 (동남아 2),2174,KE2174,고베,UKB,일본,1550,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-UKB/
+EY,7시 (동남아 2),OZ114,KE733,오사카 간사이,KIX,일본,1640,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,"2026-11-20,2026-11-24,2026-11-28",https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),2155,KE2155,구마모토,KMJ,일본,1645,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KMJ/
+EY,7시 (동남아 2),2156,KE2156,구마모토,KMJ,일본,1645,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KMJ/
+EY,7시 (동남아 2),2119,KE2119,오사카 간사이,KIX,일본,1650,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2119
+EY,7시 (동남아 2),491,KE491,양곤,RGN,동남아시아,1715,0,outbound,2026-12-04,2027-03-27,1,월,,https://info.flightmapper.net/flight/Korean_Air_KE_491
+EY,7시 (동남아 2),492,KE492,양곤,RGN,동남아시아,1715,0,paired_outbound,2026-12-04,2027-03-27,1,월,,https://info.flightmapper.net/flight/Korean_Air_KE_491
+EY,7시 (동남아 2),OZ747,KE675,푸껫,HKT,동남아시아,1720,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),OZ1165,KE2121,오사카 간사이,KIX,일본,1720,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),OZ741,KE667,방콕,BKK,동남아시아,1805,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),467,KE467,나트랑,CXR,동남아시아,1805,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_467
+EY,7시 (동남아 2),468,KE468,나트랑,CXR,동남아시아,1805,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_467
+EY,7시 (동남아 2),485,KE485,푸꾸옥,PQC,동남아시아,1825,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_485
+EY,7시 (동남아 2),486,KE486,푸꾸옥,PQC,동남아시아,1825,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_485
+EY,7시 (동남아 2),459,KE459,다낭,DAD,동남아시아,1840,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_459
+EY,7시 (동남아 2),460,KE460,다낭,DAD,동남아시아,1840,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_459
+EY,7시 (동남아 2),781,KE781,후쿠오카,FUK,일본,1840,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_781
+EY,7시 (동남아 2),782,KE782,후쿠오카,FUK,일본,1840,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_781
+EY,7시 (동남아 2),683,KE683,치앙마이,CNX,동남아시아,1845,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_683
+EY,7시 (동남아 2),OZ116,KE735,오사카 간사이,KIX,일본,1845,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),447,KE447,하노이,HAN,동남아시아,1845,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_447
+EY,7시 (동남아 2),689,KE689,프놈펜,KTI,동남아시아,1850,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_689
+EY,7시 (동남아 2),749,KE749,나고야,NGO,일본,1850,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NGO/
+EY,7시 (동남아 2),721,KE721,오사카 간사이,KIX,일본,1855,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_721
+EY,7시 (동남아 2),OZ733,KE449,하노이,HAN,동남아시아,1930,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),OZ739,KE691,프놈펜,KTI,동남아시아,1935,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,7시 (동남아 2),417,KE417,괌,GUM,대양주,1945,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-GUM/
+EY,7시 (동남아 2),625,KE625,마닐라,MNL,동남아시아,2005,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_625
+EY,7시 (동남아 2),737,KE737,오사카 간사이,KIX,일본,2055,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KIX/
+EY,7시 (동남아 2),OZ118,KE739,오사카 간사이,KIX,일본,2100,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,017,KE017,로스앤젤레스,LAX,미주,1430,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_17
+EY,스낵조,017,KE017,로스앤젤레스,LAX,미주,1430,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_17
+EY,스낵조,OZ1045,KE2109,도쿄 하네다,HND,일본,1550,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,023,KE023,샌프란시스코,SFO,미주,1600,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_23
+EY,스낵조,041,KE041,시애틀,SEA,미주,1610,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_41
+EY,스낵조,2103,KE2103,도쿄 하네다,HND,일본,1620,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2103
+EY,스낵조,071,KE071,밴쿠버,YVR,미주,1815,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-YVR/
+EY,스낵조,411,KE411,오클랜드,AKL,대양주,1825,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_411
+EY,스낵조,684,KE684,치앙마이,CNX,동남아시아,1845,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_683
+EY,스낵조,690,KE690,프놈펜,KTI,동남아시아,1850,0,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_689
+EY,스낵조,2105,KE2105,도쿄 하네다,HND,일본,1930,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2105
+EY,스낵조,OZ1065,KE2111,도쿄 하네다,HND,일본,1935,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,407,KE407,브리즈번,BNE,대양주,1940,0,outbound,2026-12-04,2027-03-27,1356,월·수·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-BNE/
+EY,스낵조,011,KE011,로스앤젤레스,LAX,미주,1940,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_11
+EY,스낵조,085,KE085,뉴욕,JFK,미주,1940,0,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-JFK/
+EY,스낵조,OZ601,KE403,시드니,SYD,대양주,2000,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,053,KE053,호놀룰루,HNL,미주,2050,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_53
+EY,스낵조,005,KE005,라스베이거스,LAS,미주,2100,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_5
+EY,스낵조,OZ212,KE027,샌프란시스코,SFO,미주,2100,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,OZ224,KE087,뉴욕,JFK,미주,2105,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,"2026-12-15,2026-12-16",https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,OZ272,KE047,시애틀,SEA,미주,2120,0,outbound,2026-12-04,2026-12-16,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202609070002530398
+EY,스낵조,OZ272,KE047,시애틀,SEA,미주,2120,0,outbound,2026-12-17,2027-03-27,12457,월·화·목·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-SEA/
+EY,스낵조,OZ204,KE019,로스앤젤레스,LAX,미주,2130,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,스낵조,OZ232,KE051,호놀룰루,HNL,미주,2220,0,outbound,2026-12-04,2026-12-16,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202606160002529401
+EY,스낵조,OZ232,KE051,호놀룰루,HNL,미주,2220,0,outbound,2026-12-17,2027-03-27,13567,월·수·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-HNL/
+EY,스낵조,075,KE075,밴쿠버,YVR,미주,2255,0,outbound,2026-12-04,2027-03-27,1356,월·수·금·토,,https://info.flightmapper.net/flight/Korean_Air_KE_75
+EY,13시,085,KE085,뉴욕,JFK,미주,1940,0,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-JFK/
+EY,13시,053,KE053,호놀룰루,HNL,미주,2050,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_53
+EY,13시,OZ204,KE019,로스앤젤레스,LAX,미주,2130,0,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ232,KE051,호놀룰루,HNL,미주,2220,0,outbound,2026-12-04,2026-12-16,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202606160002529401
+EY,13시,OZ232,KE051,호놀룰루,HNL,미주,2220,0,outbound,2026-12-17,2027-03-27,13567,월·수·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-HNL/
+EY,13시,075,KE075,밴쿠버,YVR,미주,2255,0,outbound,2026-12-04,2027-03-27,1356,월·수·금·토,,https://info.flightmapper.net/flight/Korean_Air_KE_75
+EY,13시,OZ174,KE761,삿포로,CTS,일본,0800,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-11-27,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ173,KE762,삿포로,CTS,일본,0800,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-11-27,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,2147,KE2147,오키나와,OKA,일본,0830,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2147
+EY,13시,2148,KE2148,오키나와,OKA,일본,0830,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2147
+EY,13시,OZ102,KE701,도쿄 나리타,NRT,일본,0900,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ152,KE2195,센다이,SDJ,일본,0935,1,outbound,2026-12-04,2026-12-16,134567,월·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ152,KE2195,센다이,SDJ,일본,0935,1,outbound,2026-12-17,2026-12-17,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ152,KE2195,센다이,SDJ,일본,0935,1,outbound,2026-12-18,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ151,KE2196,센다이,SDJ,일본,0935,1,paired_outbound,2026-12-04,2026-12-16,134567,월·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ151,KE2196,센다이,SDJ,일본,0935,1,paired_outbound,2026-12-17,2026-12-17,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ151,KE2196,센다이,SDJ,일본,0935,1,paired_outbound,2026-12-18,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,703,KE703,도쿄 나리타,NRT,일본,0955,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_703
+EY,13시,704,KE704,도쿄 나리타,NRT,일본,0955,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_703
+EY,13시,765,KE765,삿포로,CTS,일본,1005,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_765
+EY,13시,766,KE766,삿포로,CTS,일본,1005,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_765
+EY,13시,2193,KE2193,아오모리,AOJ,일본,1005,1,outbound,2026-12-04,2027-03-27,24567,화·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-AOJ/
+EY,13시,2194,KE2194,아오모리,AOJ,일본,1005,1,paired_outbound,2026-12-04,2027-03-27,24567,화·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-AOJ/
+EY,13시,769,KE769,삿포로,CTS,일본,1300,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-CTS/
+EY,13시,770,KE770,삿포로,CTS,일본,1300,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-CTS/
+EY,13시,711,KE711,도쿄 나리타,NRT,일본,1325,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_711
+EY,13시,707,KE707,도쿄 나리타,NRT,일본,1445,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NRT/
+EY,13시,OZ172,KE2149,오키나와,OKA,일본,1450,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,13시,OZ171,KE2150,오키나와,OKA,일본,1445,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 1,OZ743,KE661,방콕,BKK,동남아시아,0710,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 1,OZ701,KE615,마닐라,MNL,동남아시아,0710,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 1,621,KE621,마닐라,MNL,동남아시아,0750,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_621
+EY,심야 1,401,KE401,시드니,SYD,대양주,0800,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_401
+EY,심야 1,409,KE409,멜버른,MEL,대양주,0800,1,outbound,2026-12-04,2027-03-27,357,수·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-MEL/
+EY,심야 1,033,KE033,애틀랜타,ATL,미주,0845,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ATL/
+EY,심야 1,OZ222,KE083,뉴욕,JFK,미주,0840,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,"2026-11-05,2026-11-10,2026-11-12,2026-11-17,2026-11-22,2026-11-24,2026-11-26,2026-12-02,2026-12-06,2026-12-16",https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 1,091,KE091,보스턴,BOS,미주,0910,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-BOS/
+EY,심야 1,437,KE437,자카르타,CGK,동남아시아,0935,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_437
+EY,심야 1,081,KE081,뉴욕,JFK,미주,1000,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-JFK/
+EY,심야 1,093,KE093,워싱턴,IAD,미주,1015,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-IAD/
+EY,심야 1,031,KE031,댈러스,DFW,미주,1020,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_31
+EY,심야 1,077,KE077,토론토,YYZ,미주,1020,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-YYZ/
+EY,심야 1,035,KE035,애틀랜타,ATL,미주,1035,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ATL/
+EY,심야 1,037,KE037,시카고,ORD,미주,1040,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ORD/
+EY,심야 1,OZ202,KE015,로스앤젤레스,LAX,미주,1230,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 1,497(1ST),KE497,델리,DEL,남아시아,1245,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-DEL/
+EY,심야 1,643,KE643,싱가포르,SIN,동남아시아,1435,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_643
+EY,심야 2,OZ731,KE469,호치민,SGN,동남아시아,0730,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 2,401,KE401,시드니,SYD,대양주,0800,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_401
+EY,심야 2,409,KE409,멜버른,MEL,대양주,0800,1,outbound,2026-12-04,2027-03-27,357,수·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-MEL/
+EY,심야 2,441,KE441,하노이,HAN,동남아시아,0800,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_441
+EY,심야 2,033,KE033,애틀랜타,ATL,미주,0845,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ATL/
+EY,심야 2,OZ222,KE083,뉴욕,JFK,미주,0840,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,"2026-11-05,2026-11-10,2026-11-12,2026-11-17,2026-11-22,2026-11-24,2026-11-26,2026-12-02,2026-12-06,2026-12-16",https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 2,091,KE091,보스턴,BOS,미주,0910,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-BOS/
+EY,심야 2,OZ729,KE445,하노이,HAN,동남아시아,0910,1,outbound,2026-12-04,2026-12-16,1234567,월·화·수·목·금·토·일,,assets/source-photo.jpg
+EY,심야 2,OZ729,KE445,하노이,HAN,동남아시아,0910,1,outbound,2026-12-17,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 2,471,KE471,호치민,SGN,동남아시아,0910,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_471
+EY,심야 2,657,KE657,방콕,BKK,동남아시아,0915,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-BKK/
+EY,심야 2,415,KE415,괌,GUM,대양주,0950,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_415
+EY,심야 2,081,KE081,뉴욕,JFK,미주,1000,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-JFK/
+EY,심야 2,093,KE093,워싱턴,IAD,미주,1015,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-IAD/
+EY,심야 2,031,KE031,댈러스,DFW,미주,1020,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_31
+EY,심야 2,077,KE077,토론토,YYZ,미주,1020,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-YYZ/
+EY,심야 2,035,KE035,애틀랜타,ATL,미주,1035,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ATL/
+EY,심야 2,037,KE037,시카고,ORD,미주,1040,1,outbound,2026-12-04,2027-03-27,3456,수·목·금·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-ORD/
+EY,심야 2,457,KE457,다낭,DAD,동남아시아,1110,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_457
+EY,심야 2,458,KE458,다낭,DAD,동남아시아,1110,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_457
+EY,심야 2,OZ202,KE015,로스앤젤레스,LAX,미주,1230,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-16,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 2,695,KE695,카트만두,KTM,남아시아,1230,1,outbound,2026-12-04,2027-03-27,26,화·토,,https://info.flightmapper.net/flight/Korean_Air_KE_695
+EY,심야 2,695,KE695,카트만두,KTM,남아시아,1230,1,outbound,2026-12-04,2027-03-27,26,화·토,,https://info.flightmapper.net/flight/Korean_Air_KE_695
+EY,심야 2,696,KE696,카트만두,KTM,남아시아,1230,1,paired_outbound,2026-12-04,2027-03-27,26,화·토,,https://info.flightmapper.net/flight/Korean_Air_KE_695
+EY,심야 2,696,KE696,카트만두,KTM,남아시아,1230,1,paired_outbound,2026-12-04,2027-03-27,26,화·토,,https://info.flightmapper.net/flight/Korean_Air_KE_695
+EY,심야 3,OZ132,KE777,후쿠오카,FUK,일본,0610,1,outbound,2026-12-04,2027-03-27,13457,월·수·목·금·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ131,KE778,후쿠오카,FUK,일본,0600,1,paired_outbound,2026-12-04,2027-03-27,13457,월·수·목·금·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ112,KE729,오사카 간사이,KIX,일본,0720,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,2189,KE2189,고마쓰,KMQ,일본,0725,1,outbound,2026-12-04,2027-03-27,246,화·목·토,,https://info.flightmapper.net/flight/Korean_Air_KE_2189
+EY,심야 3,2190,KE2190,고마쓰,KMQ,일본,0725,1,paired_outbound,2026-12-04,2027-03-27,246,화·목·토,,https://info.flightmapper.net/flight/Korean_Air_KE_2189
+EY,심야 3,787,KE787,후쿠오카,FUK,일본,0745,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-FUK/
+EY,심야 3,788,KE788,후쿠오카,FUK,일본,0745,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-FUK/
+EY,심야 3,OZ122,KE743,나고야,NGO,일본,0800,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,2185,KE2185,오카야마,OKJ,일본,0800,1,outbound,2026-12-04,2027-03-27,357,수·금·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2185
+EY,심야 3,2186,KE2186,오카야마,OKJ,일본,0800,1,paired_outbound,2026-12-04,2027-03-27,357,수·금·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2185
+EY,심야 3,2191,KE2191,나가사키,NGS,일본,0800,1,outbound,2026-12-04,2027-03-27,1246,월·화·목·토,,https://info.flightmapper.net/flight/Korean_Air_KE_2191
+EY,심야 3,2192,KE2192,나가사키,NGS,일본,0800,1,paired_outbound,2026-12-04,2027-03-27,1246,월·화·목·토,,https://info.flightmapper.net/flight/Korean_Air_KE_2191
+EY,심야 3,2197,KE2197,니가타,KIJ,일본,0820,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KIJ/
+EY,심야 3,2198,KE2198,니가타,KIJ,일본,0820,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KIJ/
+EY,심야 3,OZ1145,KE2115,오사카 간사이,KIX,일본,0755,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,2026-12-17,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,2171,KE2171,고베,UKB,일본,0825,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-UKB/
+EY,심야 3,2172,KE2172,고베,UKB,일본,0825,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-UKB/
+EY,심야 3,OZ1085,KE2107,도쿄 하네다,HND,일본,0840,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,723,KE723,오사카 간사이,KIX,일본,0850,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_723
+EY,심야 3,2101,KE2101,도쿄 하네다,HND,일본,0900,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2101
+EY,심야 3,2177,KE2177,오이타,OIT,일본,0915,1,outbound,2026-12-04,2027-03-27,1357,월·수·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-OIT/
+EY,심야 3,2178,KE2178,오이타,OIT,일본,0915,1,paired_outbound,2026-12-04,2027-03-27,1357,월·수·금·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-OIT/
+EY,심야 3,2181,KE2181,가고시마,KOJ,일본,0915,1,outbound,2026-12-04,2027-03-27,1246,월·화·목·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KOJ/
+EY,심야 3,2182,KE2182,가고시마,KOJ,일본,0915,1,paired_outbound,2026-12-04,2027-03-27,1246,월·화·목·토,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-KOJ/
+EY,심야 3,OZ158,KE2163,미야자키,KMI,일본,0920,1,outbound,2026-12-04,2026-12-16,357,수·금·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ158,KE2163,미야자키,KMI,일본,0920,1,outbound,2026-12-17,2026-12-17,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ158,KE2163,미야자키,KMI,일본,0920,1,outbound,2026-12-18,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ157,KE2164,미야자키,KMI,일본,0920,1,paired_outbound,2026-12-04,2026-12-16,357,수·금·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ157,KE2164,미야자키,KMI,일본,0920,1,paired_outbound,2026-12-17,2026-12-17,,비운항,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ157,KE2164,미야자키,KMI,일본,0920,1,paired_outbound,2026-12-18,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,2117,KE2117,오사카 간사이,KIX,일본,0925,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2117
+EY,심야 3,745,KE745,나고야,NGO,일본,1035,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NGO/
+EY,심야 3,2183,KE2183,히로시마,HIJ,일본,1035,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-HIJ/
+EY,심야 3,2184,KE2184,히로시마,HIJ,일본,1035,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-HIJ/
+EY,심야 3,791,KE791,후쿠오카,FUK,일본,1050,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_791
+EY,심야 3,792,KE792,후쿠오카,FUK,일본,1050,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_791
+EY,심야 3,727,KE727,오사카 간사이,KIX,일본,1105,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://info.flightmapper.net/flight/Korean_Air_KE_727
+EY,심야 3,OZ1163,KE2167,고베,UKB,일본,1155,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ1153,KE2168,고베,UKB,일본,1155,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,497(BOX),KE497,델리,DEL,남아시아,1245,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flight.mustarddata.com/airlines/korean-air/routes/ICN-DEL/
+EY,심야 3,OZ134,KE779,후쿠오카,FUK,일본,1310,1,outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,OZ133,KE780,후쿠오카,FUK,일본,1310,1,paired_outbound,2026-12-04,2027-03-27,1234567,월·화·수·목·금·토·일,,https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944
+EY,심야 3,2179,KE2179,가고시마,KOJ,일본,1440,1,outbound,2026-12-04,2027-03-27,357,수·금·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2179
+EY,심야 3,2180,KE2180,가고시마,KOJ,일본,1440,1,paired_outbound,2026-12-04,2027-03-27,357,수·금·일,,https://info.flightmapper.net/flight/Korean_Air_KE_2179

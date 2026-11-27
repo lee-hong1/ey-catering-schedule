@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>EY 조업 현황표</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: 원본 조업 현황 인쇄본처럼 조별 FLT/STD 그리드 + 도착지 열. 상단 남색 밴드, 탭으로 판 전환 */
+:root{
+  --bg:#f3f4f7; --paper:#ffffff; --ink:#1b2233; --muted:#5d6677; --line:#c9ced8; --line-strong:#8e96a6;
+  --navy:#1f2b47; --navy-ink:#ffffff; --period:#ffd60a;
+  --head:#e4e7ee; --hours:#f7e9ee;
+  --oz:#c0262d; --gray:#dfe2e7; --dgray:#c4c8cf; --blue:#d4e6f6; --green:#e3f0d2; --conv:#fff4b8; --conv-ink:#6b5600;
+  --est:#8a6d00; --warn:#b3471d; --focus:#2563eb; --hit:#ffe37a;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --f-num:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12151c; --paper:#1a1f29; --ink:#e6e9ef; --muted:#9aa3b4; --line:#323a48; --line-strong:#4d5668;
+  --navy:#0e1424; --navy-ink:#f2f4f8; --period:#ffd60a; --head:#252c39; --hours:#33262c;
+  --oz:#ff6b6b; --gray:#2b313d; --dgray:#3a4150; --blue:#1d3349; --green:#233420; --conv:#3d3410; --conv-ink:#ffe08a;
+  --est:#e6c35c; --warn:#ff9a6b; --focus:#7aa7ff; --hit:#6b5a12; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151c; --paper:#1a1f29; --ink:#e6e9ef; --muted:#9aa3b4; --line:#323a48; --line-strong:#4d5668;
+  --navy:#0e1424; --navy-ink:#f2f4f8; --period:#ffd60a; --head:#252c39; --hours:#33262c;
+  --oz:#ff6b6b; --gray:#2b313d; --dgray:#3a4150; --blue:#1d3349; --green:#233420; --conv:#3d3410; --conv-ink:#ffe08a;
+  --est:#e6c35c; --warn:#ff9a6b; --focus:#7aa7ff; --hit:#6b5a12; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.45}
+.band{background:var(--navy);color:var(--navy-ink)}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1800px;margin:0 auto}
+.band .wrap{padding-block:18px 0;display:flex;flex-direction:column;gap:14px}
+h1{margin:0;font-size:clamp(20px,3vw,28px);font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+h1 .period{color:var(--period);font-family:var(--f-num);font-weight:600;margin-left:.35em}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tab{appearance:none;border:0;background:transparent;color:inherit;opacity:.72;font:inherit;font-weight:600;padding:10px 14px;border-radius:8px 8px 0 0;cursor:pointer}
+.tab:hover{opacity:1}
+.tab[aria-selected="true"]{background:var(--bg);color:var(--ink);opacity:1}
+.tab:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+main.wrap{padding-block:16px 40px;display:flex;flex-direction:column;gap:14px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.toolbar label{display:inline-flex;gap:6px;align-items:center;color:var(--muted);cursor:pointer}
+.search{display:flex;gap:6px;align-items:center}
+.search input{font:inherit;font-family:var(--f-num);width:9.5em;padding:6px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--paper);color:var(--ink)}
+.count{font-size:12px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid var(--line-strong);vertical-align:-3px;margin-right:5px;border-radius:2px}
+.lede{margin:0;color:var(--muted);max-width:70ch}
+.scroller{overflow-x:auto;background:var(--paper);border:1px solid var(--line-strong);border-radius:6px;-webkit-overflow-scrolling:touch}
+table.grid{border-collapse:collapse;font-variant-numeric:tabular-nums;width:max-content;min-width:100%}
+.grid th,.grid td{border:1px solid var(--line);padding:0 6px;height:30px;text-align:center;white-space:nowrap}
+.grid thead th{background:var(--head);font-weight:600}
+.grid thead tr.shift th{font-size:14px;line-height:1.25;padding:8px 6px;border-bottom-color:var(--line)}
+.grid thead tr.shift .sub{display:block;font-size:12.5px;color:var(--muted);font-weight:500}
+.grid thead tr.hours th{background:var(--hours);font-weight:500;font-size:12px;color:var(--muted)}
+.grid thead tr.hours b{display:block;font-family:var(--f-num);color:var(--ink);font-weight:500}
+.grid thead tr.cols th{font-size:11.5px;letter-spacing:.06em;color:var(--muted);height:26px}
+.grid .gstart{border-left:2px solid var(--line-strong)}
+td.flt{font-family:var(--f-num);font-weight:500;min-width:4.6em}
+td.std{font-family:var(--f-num);min-width:3.6em}
+td.dst{text-align:left;font-size:12.5px;min-width:6.4em;color:var(--ink)}
+td.dst .iata{font-family:var(--f-num);font-size:10.5px;color:var(--muted);margin-left:4px}
+td.dst .ret{font-size:10.5px;color:var(--muted);margin-left:3px}
+td.dst .est{color:var(--est);font-size:10.5px;margin-left:3px;cursor:help}
+td.dst .gmp{font-size:10px;font-weight:600;color:var(--focus);margin-right:4px;font-family:var(--f-num)}
+.oz{color:var(--oz);font-weight:600}
+td.c-g{background:var(--gray)} td.c-dg{background:var(--dgray)} td.c-b{background:var(--blue)} td.c-gr{background:var(--green)}
+td.conv .ke{background:var(--conv);color:var(--conv-ink);padding:1px 4px;border-radius:3px;font-weight:600}
+td.conv .from{display:block;font-size:9.5px;color:var(--oz);line-height:1;margin-top:1px;font-weight:500}
+td .flag{color:var(--warn);font-size:11px;margin-left:3px;cursor:help}
+tr td.hit{box-shadow:inset 0 0 0 2px var(--focus);background:var(--hit)}
+.hide-dst .dstc{display:none}
+.hide-from td.conv .from{display:none}
+.panel[hidden]{display:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px;min-width:0}
+.box h2{font-size:15px;margin:0 0 8px}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.box p{margin:0 0 8px;color:var(--muted)}
+table.conv{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+table.conv th,table.conv td{border:1px solid var(--line);padding:5px 8px;text-align:center;white-space:nowrap}
+table.conv thead th{background:var(--navy);color:var(--navy-ink);font-weight:600}
+table.conv td.ozc{background:var(--conv);color:var(--conv-ink);font-family:var(--f-num);font-weight:600}
+table.conv td.kec{font-family:var(--f-num)}
+table.conv td.grp{font-weight:600;background:var(--head)}
+.foot{font-size:12px;color:var(--muted)}
+.foot a{color:inherit}
+@media (max-width:600px){.grid th,.grid td{height:28px;padding:0 4px}}
+@media print{
+  @page{size:A3 landscape;margin:8mm}
+  body{background:#fff;color:#000}
+  .tabs,.toolbar{display:none}
+  .band{background:#1f2b47 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .scroller{overflow:visible;border:0}
+  td,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table.grid{font-size:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <h1>[EY 조업 현황] <span class="period" id="period">2026.12/04 ~ 12/16 기준</span></h1>
+    <nav class="tabs" role="tablist" aria-label="조업 현황 판 선택">
+      <button class="tab" role="tab" id="tab-a" data-view="a" aria-selected="true">12/04 ~ 12/16 (KE+OZ)</button>
+      <button class="tab" role="tab" id="tab-b" data-view="b" aria-selected="false">12/17 ~ (KE 통일)</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="panel-grid">
+    <div class="toolbar">
+      <div class="search"><input id="q" type="search" placeholder="편명 검색 예: 017" aria-label="편명 검색"><span class="count" id="count"></span></div>
+      <label><input type="checkbox" id="opt-dst" checked> 도착지 표시</label>
+      <label id="lbl-from"><input type="checkbox" id="opt-from" checked> 기존 OZ 편명 함께 표시</label>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="scroller"><table class="grid" id="grid"></table></div>
+    <p class="foot" id="gridfoot"></p>
+  </section>
+</main>
+
+<script>
+const DATA = {"title":"EY 조업 현황","periodA":"2026.12/04 ~ 12/16","periodB":"2026.12/17 ~","shifts":[{"id":"k7","name":"7시 (한식)","sub":"미서부 1ST","hours":"07:00-16:00","start":"07:00","end":"16:00","cols":[[{"flt":"017","std":"1430","cls":"","airline":"KE","ke":"KE017","kenum":"017","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"023","std":"1600","cls":"","airline":"KE","ke":"KE023","kenum":"023","tag":"","route":{"apt":"SFO","city":"샌프란시스코","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"041","std":"1610","cls":"","airline":"KE","ke":"KE041","kenum":"041","tag":"","route":{"apt":"SEA","city":"시애틀","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"651","std":"1720","cls":"","airline":"KE","ke":"KE651","kenum":"651","tag":"","route":{"apt":"BKK","city":"방콕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"071","std":"1815","cls":"","airline":"KE","ke":"KE071","kenum":"071","tag":"","route":{"apt":"YVR","city":"밴쿠버","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"411","std":"1825","cls":"","airline":"KE","ke":"KE411","kenum":"411","tag":"","route":{"apt":"AKL","city":"오클랜드","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"475","std":"1850","cls":"","airline":"KE","ke":"KE475","kenum":"475","tag":"","route":{"apt":"SGN","city":"호치민","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"653","std":"1905","cls":"","airline":"KE","ke":"KE653","kenum":"653","tag":"","route":{"apt":"BKK","city":"방콕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ735","std":"1925","cls":"","airline":"OZ","ke":"KE477","kenum":"477","tag":"","route":{"apt":"SGN","city":"호치민","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"011","std":"1940","cls":"","airline":"KE","ke":"KE011","kenum":"011","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"407","std":"1940","cls":"","airline":"KE","ke":"KE407","kenum":"407","tag":"","route":{"apt":"BNE","city":"브리즈번","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ601","std":"2000","cls":"","airline":"OZ","ke":"KE403","kenum":"403","tag":"","route":{"apt":"SYD","city":"시드니","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"479","std":"2005","cls":"","airline":"KE","ke":"KE479","kenum":"479","tag":"","route":{"apt":"SGN","city":"호치민","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"005","std":"2100","cls":"","airline":"KE","ke":"KE005","kenum":"005","tag":"","route":{"apt":"LAS","city":"라스베이거스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ212","std":"2100","cls":"","airline":"OZ","ke":"KE027","kenum":"027","tag":"","route":{"apt":"SFO","city":"샌프란시스코","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ224","std":"2100","cls":"","airline":"OZ","ke":"KE087","kenum":"087","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ272","std":"2120","cls":"","airline":"OZ","ke":"KE047","kenum":"047","tag":"","route":{"apt":"SEA","city":"시애틀","conf":"k","org":"ICN","ret":false},"flag":""}]]},{"id":"sea1","name":"7시 (동남아 1)","sub":"","hours":"07:00-16:00","start":"07:00","end":"16:00","cols":[[{"flt":"OZ106","std":"1535","cls":"","airline":"OZ","ke":"KE715","kenum":"715","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ761","std":"1540","cls":"","airline":"OZ","ke":"KE435","kenum":"435","tag":"","route":{"apt":"CGK","city":"자카르타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"431","std":"1620","cls":"","airline":"KE","ke":"KE431","kenum":"431","tag":"","route":{"apt":"DPS","city":"발리","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ751","std":"1620","cls":"","airline":"OZ","ke":"KE641","kenum":"641","tag":"","route":{"apt":"SIN","city":"싱가포르","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"427","std":"1640","cls":"","airline":"KE","ke":"KE427","kenum":"427","tag":"","route":{"apt":"KUL","city":"쿠알라룸푸르","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"677","std":"1645","cls":"","airline":"KE","ke":"KE677","kenum":"677","tag":"","route":{"apt":"HKT","city":"푸껫","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"713","std":"1655","cls":"","airline":"KE","ke":"KE713","kenum":"713","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"433","std":"1750","cls":"","airline":"KE","ke":"KE433","kenum":"433","tag":"","route":{"apt":"DPS","city":"발리","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ108","std":"1800","cls":"","airline":"OZ","ke":"KE717","kenum":"717","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"645","std":"1835","cls":"","airline":"KE","ke":"KE645","kenum":"645","tag":"","route":{"apt":"SIN","city":"싱가포르","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"601","std":"1845","cls":"","airline":"KE","ke":"KE601","kenum":"601","tag":"","route":{"apt":"CEB","city":"세부","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"623","std":"1855","cls":"","airline":"KE","ke":"KE623","kenum":"623","tag":"","route":{"apt":"MNL","city":"마닐라","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"705","std":"1855","cls":"","airline":"KE","ke":"KE705","kenum":"705","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ703","std":"1920","cls":"","airline":"OZ","ke":"KE629","kenum":"629","tag":"","route":{"apt":"MNL","city":"마닐라","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"659","std":"2015","cls":"","airline":"KE","ke":"KE659","kenum":"659","tag":"","route":{"apt":"BKK","city":"방콕","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"751","std":"2040","cls":"","airline":"KE","ke":"KE751","kenum":"751","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ178","std":"2130","cls":"","airline":"OZ","ke":"KE755","kenum":"755","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ707","std":"2205","cls":"","airline":"OZ","ke":"KE605","kenum":"605","tag":"","route":{"apt":"CRK","city":"클락","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"647","std":"2315","cls":"","airline":"KE","ke":"KE647","kenum":"647","tag":"","route":{"apt":"SIN","city":"싱가포르","conf":"v","org":"ICN","ret":false},"flag":""}]]},{"id":"sea2","name":"7시 (동남아 2)","sub":"","hours":"07:00-16:00","start":"07:00","end":"16:00","cols":[[{"flt":"725","std":"1510","cls":"","airline":"KE","ke":"KE725","kenum":"725","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ124","std":"1535","cls":"","airline":"OZ","ke":"KE747","kenum":"747","tag":"","route":{"apt":"NGO","city":"나고야","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2173","std":"1550","cls":"g","airline":"KE","ke":"KE2173","kenum":"2173","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2174","std":"1550","cls":"g","airline":"KE","ke":"KE2174","kenum":"2174","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ114","std":"1640","cls":"","airline":"OZ","ke":"KE733","kenum":"733","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2155","std":"1645","cls":"g","airline":"KE","ke":"KE2155","kenum":"2155","tag":"","route":{"apt":"KMJ","city":"구마모토","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2156","std":"1645","cls":"g","airline":"KE","ke":"KE2156","kenum":"2156","tag":"","route":{"apt":"KMJ","city":"구마모토","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2119","std":"1650","cls":"","airline":"KE","ke":"KE2119","kenum":"2119","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"491","std":"1715","cls":"g","airline":"KE","ke":"KE491","kenum":"491","tag":"","route":{"apt":"RGN","city":"양곤","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"492","std":"1715","cls":"g","airline":"KE","ke":"KE492","kenum":"492","tag":"","route":{"apt":"RGN","city":"양곤","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ747","std":"1720","cls":"","airline":"OZ","ke":"KE675","kenum":"675","tag":"","route":{"apt":"HKT","city":"푸껫","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ1165","std":"1720","cls":"","airline":"OZ","ke":"KE2121","kenum":"2121","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"OZ741","std":"1805","cls":"","airline":"OZ","ke":"KE667","kenum":"667","tag":"","route":{"apt":"BKK","city":"방콕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"467","std":"1805","cls":"g","airline":"KE","ke":"KE467","kenum":"467","tag":"","route":{"apt":"CXR","city":"나트랑","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"468","std":"1805","cls":"g","airline":"KE","ke":"KE468","kenum":"468","tag":"","route":{"apt":"CXR","city":"나트랑","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"485","std":"1825","cls":"g","airline":"KE","ke":"KE485","kenum":"485","tag":"","route":{"apt":"PQC","city":"푸꾸옥","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"486","std":"1825","cls":"g","airline":"KE","ke":"KE486","kenum":"486","tag":"","route":{"apt":"PQC","city":"푸꾸옥","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"459","std":"1840","cls":"g","airline":"KE","ke":"KE459","kenum":"459","tag":"","route":{"apt":"DAD","city":"다낭","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"460","std":"1840","cls":"g","airline":"KE","ke":"KE460","kenum":"460","tag":"","route":{"apt":"DAD","city":"다낭","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"781","std":"1840","cls":"g","airline":"KE","ke":"KE781","kenum":"781","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"782","std":"1840","cls":"g","airline":"KE","ke":"KE782","kenum":"782","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"683","std":"1845","cls":"g","airline":"KE","ke":"KE683","kenum":"683","tag":"","route":{"apt":"CNX","city":"치앙마이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ116","std":"1845","cls":"","airline":"OZ","ke":"KE735","kenum":"735","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"447","std":"1845","cls":"","airline":"KE","ke":"KE447","kenum":"447","tag":"","route":{"apt":"HAN","city":"하노이","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"689","std":"1850","cls":"g","airline":"KE","ke":"KE689","kenum":"689","tag":"","route":{"apt":"KTI","city":"프놈펜","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"749","std":"1850","cls":"","airline":"KE","ke":"KE749","kenum":"749","tag":"","route":{"apt":"NGO","city":"나고야","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"721","std":"1855","cls":"","airline":"KE","ke":"KE721","kenum":"721","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":"사진 하단(동남아2 1열) 이후 행이 더 있을 수 있음"}],[{"flt":"OZ733","std":"1930","cls":"","airline":"OZ","ke":"KE449","kenum":"449","tag":"","route":{"apt":"HAN","city":"하노이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ739","std":"1935","cls":"g","airline":"OZ","ke":"KE691","kenum":"691","tag":"","route":{"apt":"KTI","city":"프놈펜","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"417","std":"1945","cls":"","airline":"KE","ke":"KE417","kenum":"417","tag":"","route":{"apt":"GUM","city":"괌","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"625","std":"2005","cls":"","airline":"KE","ke":"KE625","kenum":"625","tag":"","route":{"apt":"MNL","city":"마닐라","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"737","std":"2055","cls":"","airline":"KE","ke":"KE737","kenum":"737","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ118","std":"2105","cls":"","airline":"OZ","ke":"KE739","kenum":"739","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""}]]},{"id":"snack","name":"스낵조","sub":"미서부 2ND","hours":"08:30-17:30","start":"08:30","end":"17:30","cols":[[{"flt":"017","std":"1430","cls":"","airline":"KE","ke":"KE017","kenum":"017","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ1045","std":"1550","cls":"b","airline":"OZ","ke":"KE2109","kenum":"2109","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"023","std":"1600","cls":"","airline":"KE","ke":"KE023","kenum":"023","tag":"","route":{"apt":"SFO","city":"샌프란시스코","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"041","std":"1610","cls":"","airline":"KE","ke":"KE041","kenum":"041","tag":"","route":{"apt":"SEA","city":"시애틀","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2103","std":"1620","cls":"b","airline":"KE","ke":"KE2103","kenum":"2103","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"071","std":"1815","cls":"","airline":"KE","ke":"KE071","kenum":"071","tag":"","route":{"apt":"YVR","city":"밴쿠버","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"411","std":"1825","cls":"","airline":"KE","ke":"KE411","kenum":"411","tag":"","route":{"apt":"AKL","city":"오클랜드","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"684","std":"1845","cls":"g","airline":"KE","ke":"KE684","kenum":"684","tag":"","route":{"apt":"CNX","city":"치앙마이","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"690","std":"1850","cls":"g","airline":"KE","ke":"KE690","kenum":"690","tag":"","route":{"apt":"KTI","city":"프놈펜","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2105","std":"1930","cls":"b","airline":"KE","ke":"KE2105","kenum":"2105","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"OZ1065","std":"1935","cls":"b","airline":"OZ","ke":"KE2111","kenum":"2111","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"k","org":"GMP","ret":false},"flag":"변환표는 KE2111, AeroRoutes 공지는 KE2105. 변환표 기준 사용"},{"flt":"407","std":"1940","cls":"","airline":"KE","ke":"KE407","kenum":"407","tag":"","route":{"apt":"BNE","city":"브리즈번","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"011","std":"1940","cls":"","airline":"KE","ke":"KE011","kenum":"011","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"085","std":"1940","cls":"","airline":"KE","ke":"KE085","kenum":"085","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ601","std":"2000","cls":"","airline":"OZ","ke":"KE403","kenum":"403","tag":"","route":{"apt":"SYD","city":"시드니","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"053","std":"2050","cls":"","airline":"KE","ke":"KE053","kenum":"053","tag":"","route":{"apt":"HNL","city":"호놀룰루","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"005","std":"2100","cls":"","airline":"KE","ke":"KE005","kenum":"005","tag":"","route":{"apt":"LAS","city":"라스베이거스","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ212","std":"2100","cls":"","airline":"OZ","ke":"KE027","kenum":"027","tag":"","route":{"apt":"SFO","city":"샌프란시스코","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ224","std":"2100","cls":"","airline":"OZ","ke":"KE087","kenum":"087","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ272","std":"2120","cls":"","airline":"OZ","ke":"KE047","kenum":"047","tag":"","route":{"apt":"SEA","city":"시애틀","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ204","std":"2130","cls":"","airline":"OZ","ke":"KE019","kenum":"019","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ232","std":"2220","cls":"","airline":"OZ","ke":"KE051","kenum":"051","tag":"","route":{"apt":"HNL","city":"호놀룰루","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"075","std":"2255","cls":"","airline":"KE","ke":"KE075","kenum":"075","tag":"","route":{"apt":"YVR","city":"밴쿠버","conf":"v","org":"ICN","ret":false},"flag":""}]]},{"id":"pm13","name":"13시","sub":"","hours":"13:00-22:00","start":"13:00","end":"22:00","cols":[[{"flt":"085","std":"1940","cls":"gr","airline":"KE","ke":"KE085","kenum":"085","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"053","std":"2050","cls":"gr","airline":"KE","ke":"KE053","kenum":"053","tag":"","route":{"apt":"HNL","city":"호놀룰루","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ204","std":"2130","cls":"gr","airline":"OZ","ke":"KE019","kenum":"019","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ232","std":"2220","cls":"gr","airline":"OZ","ke":"KE051","kenum":"051","tag":"","route":{"apt":"HNL","city":"호놀룰루","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"075","std":"2255","cls":"gr","airline":"KE","ke":"KE075","kenum":"075","tag":"","route":{"apt":"YVR","city":"밴쿠버","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ174","std":"0800","cls":"g","airline":"OZ","ke":"KE761","kenum":"761","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ173","std":"0800","cls":"g","airline":"OZ","ke":"KE762","kenum":"762","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2147","std":"0830","cls":"","airline":"KE","ke":"KE2147","kenum":"2147","tag":"","route":{"apt":"OKA","city":"오키나와","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2148","std":"0830","cls":"","airline":"KE","ke":"KE2148","kenum":"2148","tag":"","route":{"apt":"OKA","city":"오키나와","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ102","std":"0900","cls":"","airline":"OZ","ke":"KE701","kenum":"701","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ152","std":"0935","cls":"dg","airline":"OZ","ke":"KE2195","kenum":"2195","tag":"","route":{"apt":"SDJ","city":"센다이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ151","std":"0935","cls":"dg","airline":"OZ","ke":"KE2196","kenum":"2196","tag":"","route":{"apt":"SDJ","city":"센다이","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"703","std":"0955","cls":"","airline":"KE","ke":"KE703","kenum":"703","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"704","std":"0955","cls":"","airline":"KE","ke":"KE704","kenum":"704","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"765","std":"1005","cls":"","airline":"KE","ke":"KE765","kenum":"765","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"766","std":"1005","cls":"","airline":"KE","ke":"KE766","kenum":"766","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2193","std":"1005","cls":"","airline":"KE","ke":"KE2193","kenum":"2193","tag":"","route":{"apt":"AOJ","city":"아오모리","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2194","std":"1005","cls":"","airline":"KE","ke":"KE2194","kenum":"2194","tag":"","route":{"apt":"AOJ","city":"아오모리","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"769","std":"1300","cls":"","airline":"KE","ke":"KE769","kenum":"769","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"770","std":"1300","cls":"","airline":"KE","ke":"KE770","kenum":"770","tag":"","route":{"apt":"CTS","city":"삿포로","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"711","std":"1325","cls":"","airline":"KE","ke":"KE711","kenum":"711","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"707","std":"1445","cls":"","airline":"KE","ke":"KE707","kenum":"707","tag":"","route":{"apt":"NRT","city":"도쿄 나리타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ172","std":"1445","cls":"","airline":"OZ","ke":"KE2149","kenum":"2149","tag":"","route":{"apt":"OKA","city":"오키나와","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ171","std":"1445","cls":"","airline":"OZ","ke":"KE2150","kenum":"2150","tag":"","route":{"apt":"OKA","city":"오키나와","conf":"v","org":"ICN","ret":true},"flag":""}]]},{"id":"n1","name":"심야 1","sub":"미동부 1ST","hours":"22:00-익일 06:00","start":"22:00","end":"06:00","cols":[[{"flt":"OZ743","std":"0710","cls":"","airline":"OZ","ke":"KE661","kenum":"661","tag":"","route":{"apt":"BKK","city":"방콕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ701","std":"0710","cls":"","airline":"OZ","ke":"KE615","kenum":"615","tag":"","route":{"apt":"MNL","city":"마닐라","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"621","std":"0750","cls":"","airline":"KE","ke":"KE621","kenum":"621","tag":"","route":{"apt":"MNL","city":"마닐라","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"401","std":"0800","cls":"","airline":"KE","ke":"KE401","kenum":"401","tag":"","route":{"apt":"SYD","city":"시드니","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"409","std":"0800","cls":"","airline":"KE","ke":"KE409","kenum":"409","tag":"","route":{"apt":"MEL","city":"멜버른","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"033","std":"0845","cls":"","airline":"KE","ke":"KE033","kenum":"033","tag":"","route":{"apt":"ATL","city":"애틀랜타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ222","std":"0850","cls":"","airline":"OZ","ke":"KE083","kenum":"083","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"091","std":"0910","cls":"","airline":"KE","ke":"KE091","kenum":"091","tag":"","route":{"apt":"BOS","city":"보스턴","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"437","std":"0935","cls":"","airline":"KE","ke":"KE437","kenum":"437","tag":"","route":{"apt":"CGK","city":"자카르타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"081","std":"1000","cls":"","airline":"KE","ke":"KE081","kenum":"081","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"093","std":"1015","cls":"","airline":"KE","ke":"KE093","kenum":"093","tag":"","route":{"apt":"IAD","city":"워싱턴","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"031","std":"1020","cls":"","airline":"KE","ke":"KE031","kenum":"031","tag":"","route":{"apt":"DFW","city":"댈러스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"077","std":"1020","cls":"","airline":"KE","ke":"KE077","kenum":"077","tag":"","route":{"apt":"YYZ","city":"토론토","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"035","std":"1035","cls":"","airline":"KE","ke":"KE035","kenum":"035","tag":"","route":{"apt":"ATL","city":"애틀랜타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"037","std":"1040","cls":"","airline":"KE","ke":"KE037","kenum":"037","tag":"","route":{"apt":"ORD","city":"시카고","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ202","std":"1230","cls":"","airline":"OZ","ke":"KE015","kenum":"015","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"497(1ST)","std":"1245","cls":"","airline":"KE","ke":"KE497","kenum":"497","tag":"(1ST)","route":{"apt":"DEL","city":"델리","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"643","std":"1435","cls":"","airline":"KE","ke":"KE643","kenum":"643","tag":"","route":{"apt":"SIN","city":"싱가포르","conf":"k","org":"ICN","ret":false},"flag":""}]]},{"id":"n2","name":"심야 2","sub":"미동부 2ND","hours":"22:00-익일 06:00","start":"22:00","end":"06:00","cols":[[{"flt":"OZ731","std":"0730","cls":"","airline":"OZ","ke":"KE469","kenum":"469","tag":"","route":{"apt":"SGN","city":"호치민","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"401","std":"0800","cls":"","airline":"KE","ke":"KE401","kenum":"401","tag":"","route":{"apt":"SYD","city":"시드니","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"409","std":"0800","cls":"","airline":"KE","ke":"KE409","kenum":"409","tag":"","route":{"apt":"MEL","city":"멜버른","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"441","std":"0800","cls":"","airline":"KE","ke":"KE441","kenum":"441","tag":"","route":{"apt":"HAN","city":"하노이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"033","std":"0845","cls":"","airline":"KE","ke":"KE033","kenum":"033","tag":"","route":{"apt":"ATL","city":"애틀랜타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ222","std":"0850","cls":"","airline":"OZ","ke":"KE083","kenum":"083","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"091","std":"0910","cls":"","airline":"KE","ke":"KE091","kenum":"091","tag":"","route":{"apt":"BOS","city":"보스턴","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ729","std":"0910","cls":"","airline":"OZ","ke":"KE445","kenum":"445","tag":"","route":{"apt":"HAN","city":"하노이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"471","std":"0910","cls":"","airline":"KE","ke":"KE471","kenum":"471","tag":"","route":{"apt":"SGN","city":"호치민","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"657","std":"0915","cls":"","airline":"KE","ke":"KE657","kenum":"657","tag":"","route":{"apt":"BKK","city":"방콕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"415","std":"0950","cls":"","airline":"KE","ke":"KE415","kenum":"415","tag":"","route":{"apt":"GUM","city":"괌","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"081","std":"1000","cls":"","airline":"KE","ke":"KE081","kenum":"081","tag":"","route":{"apt":"JFK","city":"뉴욕","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"093","std":"1015","cls":"","airline":"KE","ke":"KE093","kenum":"093","tag":"","route":{"apt":"IAD","city":"워싱턴","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"031","std":"1020","cls":"","airline":"KE","ke":"KE031","kenum":"031","tag":"","route":{"apt":"DFW","city":"댈러스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"077","std":"1020","cls":"","airline":"KE","ke":"KE077","kenum":"077","tag":"","route":{"apt":"YYZ","city":"토론토","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"035","std":"1035","cls":"","airline":"KE","ke":"KE035","kenum":"035","tag":"","route":{"apt":"ATL","city":"애틀랜타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"037","std":"1040","cls":"","airline":"KE","ke":"KE037","kenum":"037","tag":"","route":{"apt":"ORD","city":"시카고","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"457","std":"1110","cls":"g","airline":"KE","ke":"KE457","kenum":"457","tag":"","route":{"apt":"DAD","city":"다낭","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"458","std":"1110","cls":"g","airline":"KE","ke":"KE458","kenum":"458","tag":"","route":{"apt":"DAD","city":"다낭","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ202","std":"1230","cls":"","airline":"OZ","ke":"KE015","kenum":"015","tag":"","route":{"apt":"LAX","city":"로스앤젤레스","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"695","std":"1230","cls":"g","airline":"KE","ke":"KE695","kenum":"695","tag":"","route":{"apt":"KTM","city":"카트만두","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"696","std":"1230","cls":"g","airline":"KE","ke":"KE696","kenum":"696","tag":"","route":{"apt":"KTM","city":"카트만두","conf":"v","org":"ICN","ret":true},"flag":""}]]},{"id":"n3","name":"심야 3","sub":"","hours":"22:00-익일 06:00","start":"22:00","end":"06:00","cols":[[{"flt":"OZ132","std":"0600","cls":"g","airline":"OZ","ke":"KE777","kenum":"777","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ131","std":"0600","cls":"g","airline":"OZ","ke":"KE778","kenum":"778","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ112","std":"0720","cls":"","airline":"OZ","ke":"KE729","kenum":"729","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2189","std":"0725","cls":"g","airline":"KE","ke":"KE2189","kenum":"2189","tag":"","route":{"apt":"KMQ","city":"고마쓰","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2190","std":"0725","cls":"g","airline":"KE","ke":"KE2190","kenum":"2190","tag":"","route":{"apt":"KMQ","city":"고마쓰","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"787","std":"0745","cls":"g","airline":"KE","ke":"KE787","kenum":"787","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"788","std":"0745","cls":"g","airline":"KE","ke":"KE788","kenum":"788","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ122","std":"0800","cls":"","airline":"OZ","ke":"KE743","kenum":"743","tag":"","route":{"apt":"NGO","city":"나고야","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2185","std":"0800","cls":"g","airline":"KE","ke":"KE2185","kenum":"2185","tag":"","route":{"apt":"OKJ","city":"오카야마","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2186","std":"0800","cls":"g","airline":"KE","ke":"KE2186","kenum":"2186","tag":"","route":{"apt":"OKJ","city":"오카야마","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2191","std":"0800","cls":"g","airline":"KE","ke":"KE2191","kenum":"2191","tag":"","route":{"apt":"NGS","city":"나가사키","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2192","std":"0800","cls":"g","airline":"KE","ke":"KE2192","kenum":"2192","tag":"","route":{"apt":"NGS","city":"나가사키","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2197","std":"0820","cls":"g","airline":"KE","ke":"KE2197","kenum":"2197","tag":"","route":{"apt":"KIJ","city":"니가타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2198","std":"0820","cls":"g","airline":"KE","ke":"KE2198","kenum":"2198","tag":"","route":{"apt":"KIJ","city":"니가타","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ1145","std":"0825","cls":"","airline":"OZ","ke":"KE2115","kenum":"2115","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"2171","std":"0825","cls":"g","airline":"KE","ke":"KE2171","kenum":"2171","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2172","std":"0825","cls":"g","airline":"KE","ke":"KE2172","kenum":"2172","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ1085","std":"0840","cls":"","airline":"OZ","ke":"KE2107","kenum":"2107","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"GMP","ret":false},"flag":"셀 음영 판독 불확실(흰색으로 처리)"},{"flt":"723","std":"0850","cls":"","airline":"KE","ke":"KE723","kenum":"723","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2101","std":"0900","cls":"b","airline":"KE","ke":"KE2101","kenum":"2101","tag":"","route":{"apt":"HND","city":"도쿄 하네다","conf":"v","org":"GMP","ret":false},"flag":""},{"flt":"2177","std":"0915","cls":"g","airline":"KE","ke":"KE2177","kenum":"2177","tag":"","route":{"apt":"OIT","city":"오이타","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2178","std":"0915","cls":"g","airline":"KE","ke":"KE2178","kenum":"2178","tag":"","route":{"apt":"OIT","city":"오이타","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2181","std":"0915","cls":"g","airline":"KE","ke":"KE2181","kenum":"2181","tag":"","route":{"apt":"KOJ","city":"가고시마","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2182","std":"0915","cls":"g","airline":"KE","ke":"KE2182","kenum":"2182","tag":"","route":{"apt":"KOJ","city":"가고시마","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"OZ158","std":"0920","cls":"g","airline":"OZ","ke":"KE2163","kenum":"2163","tag":"","route":{"apt":"KMI","city":"미야자키","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ157","std":"0920","cls":"g","airline":"OZ","ke":"KE2164","kenum":"2164","tag":"","route":{"apt":"KMI","city":"미야자키","conf":"v","org":"ICN","ret":true},"flag":"변환표에 OZ157 없음. 12/17~ 판은 KE2164(AeroRoutes 기준)로 표기, 확인 필요"},{"flt":"2117","std":"0925","cls":"","airline":"KE","ke":"KE2117","kenum":"2117","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"v","org":"GMP","ret":false},"flag":"사진 하단(심야3 1열) 이후 행이 더 있을 수 있음"}],[{"flt":"745","std":"1035","cls":"","airline":"KE","ke":"KE745","kenum":"745","tag":"","route":{"apt":"NGO","city":"나고야","conf":"k","org":"ICN","ret":false},"flag":"사진상 인쇄가 흐림. 745/1035로 판독"},{"flt":"2183","std":"1035","cls":"g","airline":"KE","ke":"KE2183","kenum":"2183","tag":"","route":{"apt":"HIJ","city":"히로시마","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2184","std":"1035","cls":"g","airline":"KE","ke":"KE2184","kenum":"2184","tag":"","route":{"apt":"HIJ","city":"히로시마","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"791","std":"1050","cls":"g","airline":"KE","ke":"KE791","kenum":"791","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"792","std":"1050","cls":"g","airline":"KE","ke":"KE792","kenum":"792","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"727","std":"1105","cls":"","airline":"KE","ke":"KE727","kenum":"727","tag":"","route":{"apt":"KIX","city":"오사카 간사이","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ1163","std":"1155","cls":"g","airline":"OZ","ke":"KE2167","kenum":"2167","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ1153","std":"1155","cls":"g","airline":"OZ","ke":"KE2168","kenum":"2168","tag":"","route":{"apt":"UKB","city":"고베","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"497(BOX)","std":"1245","cls":"","airline":"KE","ke":"KE497","kenum":"497","tag":"(BOX)","route":{"apt":"DEL","city":"델리","conf":"k","org":"ICN","ret":false},"flag":""},{"flt":"OZ134","std":"1310","cls":"g","airline":"OZ","ke":"KE779","kenum":"779","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"OZ133","std":"1310","cls":"g","airline":"OZ","ke":"KE780","kenum":"780","tag":"","route":{"apt":"FUK","city":"후쿠오카","conf":"v","org":"ICN","ret":true},"flag":""},{"flt":"2179","std":"1440","cls":"g","airline":"KE","ke":"KE2179","kenum":"2179","tag":"","route":{"apt":"KOJ","city":"가고시마","conf":"v","org":"ICN","ret":false},"flag":""},{"flt":"2180","std":"1440","cls":"g","airline":"KE","ke":"KE2180","kenum":"2180","tag":"","route":{"apt":"KOJ","city":"가고시마","conf":"v","org":"ICN","ret":true},"flag":""}]]}],"conversion":[{"group":"장거리·미동부","oz":"OZ202","ke":"KE015","ref":""},{"group":"장거리·미동부","oz":"OZ222","ke":"KE083","ref":""},{"group":"장거리·미서부","oz":"OZ204","ke":"KE019","ref":""},{"group":"장거리·미서부","oz":"OZ212","ke":"KE027","ref":""},{"group":"장거리·미서부","oz":"OZ272","ke":"KE047","ref":""},{"group":"장거리·미서부","oz":"OZ232","ke":"KE051","ref":""},{"group":"장거리·미서부","oz":"OZ224","ke":"KE087","ref":""},{"group":"장거리·대양주","oz":"OZ601","ke":"KE403","ref":""},{"group":"동남아","oz":"OZ761","ke":"KE435","ref":"KE643 기준"},{"group":"동남아","oz":"OZ729","ke":"KE445","ref":"KE441 기준"},{"group":"동남아","oz":"OZ733","ke":"KE449","ref":"KE447 기준"},{"group":"동남아","oz":"OZ731","ke":"KE469","ref":"KE471 기준"},{"group":"동남아","oz":"OZ735","ke":"KE477","ref":"KE475 기준"},{"group":"동남아","oz":"OZ707","ke":"KE605","ref":"PR: 625기준, EY: 601기준"},{"group":"동남아","oz":"OZ701","ke":"KE615","ref":"KE621 기준"},{"group":"동남아","oz":"OZ703","ke":"KE629","ref":"KE623 기준"},{"group":"동남아","oz":"OZ751","ke":"KE641","ref":"KE643 기준"},{"group":"동남아","oz":"OZ743","ke":"KE661","ref":"KE657 기준"},{"group":"동남아","oz":"OZ741","ke":"KE667","ref":"KE651 기준"},{"group":"동남아","oz":"OZ747","ke":"KE675","ref":"KE677 기준"},{"group":"동남아","oz":"OZ739","ke":"KE691","ref":"KE651 기준"},{"group":"일본","oz":"OZ174","ke":"KE761","ref":"KE2147 기준"},{"group":"일본","oz":"OZ173","ke":"KE762","ref":"KE2148 기준"},{"group":"일본","oz":"OZ132","ke":"KE777","ref":"KE781 기준"},{"group":"일본","oz":"OZ131","ke":"KE778","ref":"KE782 기준"},{"group":"일본","oz":"OZ134","ke":"KE779","ref":"KE781 기준"},{"group":"일본","oz":"OZ133","ke":"KE780","ref":"KE782 기준"},{"group":"일본","oz":"OZ1085","ke":"KE2107","ref":"KE2101 기준"},{"group":"일본","oz":"OZ1045","ke":"KE2109","ref":"KE2103 기준"},{"group":"일본","oz":"OZ1065","ke":"KE2111","ref":"KE2103 기준"},{"group":"일본","oz":"OZ178","ke":"KE755","ref":"KE723 기준"},{"group":"일본","oz":"OZ1145","ke":"KE2115","ref":"KE721 기준"},{"group":"일본","oz":"OZ1165","ke":"KE2121","ref":"KE723 기준"},{"group":"일본","oz":"OZ112","ke":"KE729","ref":"KE721 기준"},{"group":"일본","oz":"OZ114","ke":"KE733","ref":"KE721 기준"},{"group":"일본","oz":"OZ116","ke":"KE735","ref":"KE721 기준"},{"group":"일본","oz":"OZ118","ke":"KE739","ref":"KE723 기준"},{"group":"일본","oz":"OZ158","ke":"KE2163","ref":"KE723 기준"},{"group":"일본","oz":"OZ122","ke":"KE743","ref":"KE745 기준"},{"group":"일본","oz":"OZ124","ke":"KE747","ref":"KE703 기준"},{"group":"일본","oz":"OZ102","ke":"KE701","ref":"KE705 기준"},{"group":"일본","oz":"OZ106","ke":"KE715","ref":"KE705 기준"},{"group":"일본","oz":"OZ108","ke":"KE717","ref":"KE765 기준"},{"group":"일본","oz":"OZ172","ke":"KE2149","ref":"KE766 기준"},{"group":"일본","oz":"OZ171","ke":"KE2150","ref":"KE703 기준"},{"group":"일본","oz":"OZ152","ke":"KE2195","ref":"KE766 기준"},{"group":"일본","oz":"OZ151","ke":"KE2196","ref":"KE2173 기준"},{"group":"일본","oz":"OZ1163","ke":"KE2167","ref":"KE2174 기준"},{"group":"일본","oz":"OZ1153","ke":"KE2168","ref":""}],"airports":{"LAX":"로스앤젤레스","SFO":"샌프란시스코","DFW":"댈러스","ATL":"애틀랜타","ORD":"시카고","SEA":"시애틀","HNL":"호놀룰루","YVR":"밴쿠버","YYZ":"토론토","JFK":"뉴욕","BOS":"보스턴","IAD":"워싱턴","LAS":"라스베이거스","SYD":"시드니","BNE":"브리즈번","MEL":"멜버른","AKL":"오클랜드","GUM":"괌","KUL":"쿠알라룸푸르","DPS":"발리","CGK":"자카르타","HAN":"하노이","DAD":"다낭","CXR":"나트랑","SGN":"호치민","PQC":"푸꾸옥","RGN":"양곤","DEL":"델리","CEB":"세부","CRK":"클락","MNL":"마닐라","SIN":"싱가포르","BKK":"방콕","HKT":"푸껫","CNX":"치앙마이","KTI":"프놈펜","KTM":"카트만두","NRT":"도쿄 나리타","KIX":"오사카 간사이","NGO":"나고야","HND":"도쿄 하네다","CTS":"삿포로","FUK":"후쿠오카","OKA":"오키나와","KMJ":"구마모토","KMI":"미야자키","UKB":"고베","OIT":"오이타","KOJ":"가고시마","HIJ":"히로시마","OKJ":"오카야마","KMQ":"고마쓰","NGS":"나가사키","AOJ":"아오모리","SDJ":"센다이","KIJ":"니가타"}};
+const $ = s => document.querySelector(s);
+let view = 'a';
+
+function fmtStd(s){ return s.replace(/^0/, ''); }   // 원본 표기(800, 1430)와 동일하게
+
+function dstHTML(r){
+  const rt = r.route;
+  if(!rt) return '<span class="est">확인 필요</span>';
+  let h = '';
+  if(rt.org === 'GMP') h += '<span class="gmp" title="김포 출발">GMP</span>';
+  h += rt.city + '<span class="iata">' + rt.apt + '</span>';
+  if(rt.ret) h += '<span class="ret" title="복편(현지 → 인천/김포), 왕복 탑재 페어">복편</span>';
+  if(rt.conf === 'k') h += '<span class="est" title="웹에서 편명을 직접 확인하지 못해 노선 지식으로 채움">추정</span>';
+  return h;
+}
+
+function fltHTML(r){
+  const flag = r.flag ? '<span class="flag" title="' + r.flag + '">⚠</span>' : '';
+  if(view === 'a'){
+    return r.airline === 'OZ' ? '<span class="oz">' + r.flt + '</span>' + flag : r.flt + flag;
+  }
+  if(r.airline === 'OZ'){
+    return '<span class="ke">' + r.kenum + r.tag + '</span>' + flag + '<span class="from">' + r.flt + '</span>';
+  }
+  return r.flt + flag;
+}
+
+function buildGrid(){
+  const shifts = DATA.shifts;
+  const maxRows = Math.max(...shifts.flatMap(s => s.cols.map(c => c.length)));
+  let h = '<thead><tr class="shift">';
+  shifts.forEach(s => { h += '<th class="gstart" colspan="' + (s.cols.length*3) + '" data-span="' + (s.cols.length) + '">' + s.name + (s.sub ? '<span class="sub">- ' + s.sub + '</span>' : '') + '</th>'; });
+  h += '</tr><tr class="hours">';
+  shifts.forEach(s => { h += '<th class="gstart" colspan="' + (s.cols.length*3) + '" data-span="' + (s.cols.length) + '">근무 시간<b>(' + s.hours + ')</b></th>'; });
+  h += '</tr><tr class="cols">';
+  shifts.forEach(s => s.cols.forEach((c, ci) => { h += '<th class="' + (ci===0?'gstart':'') + '">FLT</th><th>STD</th><th class="dstc">도착지</th>'; }));
+  h += '</tr></thead><tbody>';
+  for(let i = 0; i < maxRows; i++){
+    h += '<tr>';
+    shifts.forEach(s => s.cols.forEach((c, ci) => {
+      const r = c[i]; const g = ci===0 ? ' gstart' : '';
+      if(!r){ h += '<td class="flt' + g + '"></td><td class="std"></td><td class="dst dstc"></td>'; return; }
+      const cc = r.cls ? ' c-' + r.cls : '';
+      const conv = (view === 'b' && r.airline === 'OZ') ? ' conv' : '';
+      const ozc = (view === 'a' && r.airline === 'OZ') ? ' oz' : '';
+      const key = (view === 'b' ? (r.kenum || '') : r.flt.replace(/^OZ/, 'OZ')) ;
+      h += '<td class="flt' + g + cc + conv + '" data-k="' + r.flt + '|' + (r.kenum||'') + '">' + fltHTML(r) + '</td>';
+      h += '<td class="std' + cc + '"><span class="' + ozc.trim() + '">' + fmtStd(r.std) + '</span></td>';
+      h += '<td class="dst dstc' + cc + '">' + dstHTML(r) + '</td>';
+    }));
+    h += '</tr>';
+  }
+  h += '</tbody>';
+  $('#grid').innerHTML = h;
+  // 도착지 숨김 시 colspan 보정
+  applyDst();
+  search();
+}
+
+function applyDst(){
+  const on = $('#opt-dst').checked;
+  document.body.classList.toggle('hide-dst', !on);
+  document.querySelectorAll('#grid thead tr.shift th, #grid thead tr.hours th').forEach(th => {
+    th.colSpan = Number(th.dataset.span) * (on ? 3 : 2);
+  });
+}
+
+function legend(){
+  const items = [
+    ['var(--gray)','회색 음영 (원본 표기)'], ['var(--dgray)','진회색 음영 (원본 표기)'],
+    ['var(--blue)','파랑 음영: 김포(GMP) 출발편'], ['var(--green)','초록 음영 (원본 표기, 스낵조와 겹치는 편)']
+  ];
+  let h = items.map(([c,t]) => '<span><span class="sw" style="background:' + c + '"></span>' + t + '</span>').join('');
+  if(view === 'a') h = '<span><b class="oz">OZ000</b> 아시아나 편 (빨간 글씨)</span><span>숫자만: 대한항공(KE) 편</span>' + h;
+  else h = '<span><span class="sw" style="background:var(--conv)"></span>OZ에서 KE로 바뀐 편 (작은 빨간 글씨는 기존 OZ 편명)</span>' + h;
+  h += '<span><span class="ret" style="color:var(--muted)">복편</span> 현지 출발 복편 (왕복 페어)</span><span><span class="est" style="color:var(--est)">추정</span> 도착지 웹 미확인</span><span><span class="flag" style="color:var(--warn)">⚠</span> 판독·변환 주의 (마우스를 올리면 설명)</span>';
+  $('#legend').innerHTML = h;
+}
+
+function search(){
+  const q = $('#q').value.trim().toUpperCase().replace(/^KE/, '');
+  let n = 0;
+  document.querySelectorAll('#grid td.flt').forEach(td => {
+    const k = (td.dataset.k || '').toUpperCase();
+    const hit = q && k.split('|').some(x => x && (x === q || x.replace(/\(.*\)/,'') === q || x.replace(/^0+/,'') === q.replace(/^0+/,'')));
+    const tr = td.parentElement; const idx = [...tr.children].indexOf(td);
+    [td, tr.children[idx+1], tr.children[idx+2]].forEach(c => c && c.classList.toggle('hit', !!hit));
+    if(hit) n++;
+  });
+  $('#count').textContent = q ? (n ? n + '곳에 있음' : '없음') : '';
+}
+
+function buildConv(){
+  const conv = DATA.conversion;
+  let h = '<thead><tr><th>구분</th><th>12/04 ~ 12/16 (KE+OZ)</th><th>12/17 ~ (KE)</th><th>도착지</th><th>참고 내용</th></tr></thead><tbody>';
+  let prev = null;
+  conv.forEach((c, i) => {
+    const span = conv.filter(x => x.group === c.group).length;
+    const rt = findRoute(c.oz);
+    h += '<tr>' + (c.group !== prev ? '<td class="grp" rowspan="' + span + '">' + c.group + '</td>' : '') +
+      '<td class="ozc">' + c.oz + '</td><td class="kec">' + c.ke + '</td><td style="text-align:left">' + (rt ? dstHTML({route: rt}) : '') + '</td><td>' + c.ref + '</td></tr>';
+    prev = c.group;
+  });
+  $('#convtable').innerHTML = h + '</tbody>';
+}
+function findRoute(oz){
+  for(const s of DATA.shifts) for(const c of s.cols) for(const r of c) if(r.flt === oz) return r.route;
+  return null;
+}
+
+function buildMemo(){
+  const flags = [];
+  DATA.shifts.forEach(s => s.cols.forEach(c => c.forEach(r => { if(r.flag) flags.push('<li><b>' + s.name + (s.sub ? ' (' + s.sub + ')' : '') + ' · ' + r.flt + ' ' + fmtStd(r.std) + '</b>: ' + r.flag + '</li>'); })));
+  const est = new Set();
+  DATA.shifts.forEach(s => s.cols.forEach(c => c.forEach(r => { if(r.route && r.route.conf === 'k') est.add((r.ke || r.flt) + ' ' + r.route.city); })));
+  $('#memo').innerHTML =
+    '<div class="box"><h2>판독 주의 칸</h2><p>사진 5장을 서로 겹치는 부분끼리 대조해 옮겼습니다. 아래 칸만 원본 확인을 권합니다.</p><ul>' + flags.join('') + '<li><b>변환표 참고내용</b>: 사진 기울기 때문에 일본 노선 하단(OZ151~OZ1153) 참고내용 행 정렬이 약간 불확실합니다.</li></ul></div>' +
+    '<div class="box"><h2>도착지 확인 방법</h2><p>OZ→KE 변환편은 AeroRoutes의 대한항공·아시아나 편명 변경 공지(2026.11)로, 나머지 KE 편은 항공편 조회 사이트(trip.com, FlightAware 등)로 확인했습니다. 짝수 편명은 현지 출발 복편이라 같은 노선으로 표시하고 "복편"을 붙였습니다.</p><p>웹에서 편명을 직접 확인하지 못해 노선 지식으로 채운 편 (표에 "추정"):</p><ul><li>' + [...est].sort().join(', ') + '</li></ul></div>' +
+    '<div class="box"><h2>12/17 ~ 판 작성 기준</h2><ul><li>OZ 편은 변환표의 KE 편명으로 바꿨고, 조 구분·STD·셀 음영은 12/04~12/16 판과 같게 두었습니다. 12/17 이후 STD가 바뀌면 알려 주세요.</li><li>OZ157은 변환표에 없어 KE2164(미야자키 복편)로 표기했습니다.</li><li>OZ1065는 변환표대로 KE2111로 표기했습니다. 항공사 공지 기사에는 KE2105로 나와 있어 확인이 필요합니다(KE2105는 스낵조에 이미 있음).</li></ul></div>';
+}
+
+function setView(v){
+  view = v;
+  document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', String(t.dataset.view === v)));
+  const grid = v === 'a' || v === 'b';
+  $('#panel-grid').hidden = !grid;
+  $('#period').textContent = v === 'b' ? '2026.12/17 ~ 기준' : '2026.12/04 ~ 12/16 기준';
+  $('#lbl-from').hidden = v !== 'b';
+  if(grid){ buildGrid(); legend(); }
+  const total = DATA.shifts.reduce((a,s) => a + s.cols.reduce((b,c) => b + c.length, 0), 0);
+  $('#gridfoot').innerHTML = '총 ' + total + '칸 (조 간 중복 편 포함). STD는 인천/김포 출발 예정 시각(현지 시각 KST), 원본처럼 앞자리 0 없이 표기. 심야조의 오전 STD는 익일 출발편입니다.';
+  try{ localStorage.setItem('ey-view', v); }catch(e){}
+
+}
+
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setView(t.dataset.view)));
+$('#opt-dst').addEventListener('change', applyDst);
+$('#opt-from').addEventListener('change', e => document.body.classList.toggle('hide-from', !e.target.checked));
+$('#q').addEventListener('input', search);
+window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if('ab'.includes(v) && v) setView(v); });
+
+let start = location.hash.slice(1);
+if(!start || !'ab'.includes(start)){ try{ start = localStorage.getItem('ey-view') || 'a'; }catch(e){ start = 'a'; } }
+if(!['a','b'].includes(start)) start = 'a';
+setView(start);
+</script>
+
+</body></html>
+

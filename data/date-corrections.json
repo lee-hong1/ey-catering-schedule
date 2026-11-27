@@ -1,0 +1,121 @@
+[
+  {
+    "shift": "13시",
+    "flight": "769",
+    "std": "1300",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "13시",
+    "flight": "770",
+    "std": "1300",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "13시",
+    "flight": "711",
+    "std": "1325",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "13시",
+    "flight": "707",
+    "std": "1445",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "13시",
+    "flight": "OZ172",
+    "std": "1445",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "13시",
+    "flight": "OZ171",
+    "std": "1445",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 1",
+    "flight": "OZ202",
+    "std": "1230",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 1",
+    "flight": "497(1ST)",
+    "std": "1245",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 1",
+    "flight": "643",
+    "std": "1435",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 2",
+    "flight": "OZ202",
+    "std": "1230",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 2",
+    "flight": "695",
+    "std": "1230",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 2",
+    "flight": "696",
+    "std": "1230",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 3",
+    "flight": "497(BOX)",
+    "std": "1245",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 3",
+    "flight": "OZ134",
+    "std": "1310",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 3",
+    "flight": "OZ133",
+    "std": "1310",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 3",
+    "flight": "2179",
+    "std": "1440",
+    "oldOffset": 0,
+    "correctOffset": 1
+  },
+  {
+    "shift": "심야 3",
+    "flight": "2180",
+    "std": "1440",
+    "oldOffset": 0,
+    "correctOffset": 1
+  }
+]
