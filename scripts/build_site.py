@@ -12,6 +12,7 @@ print('Built flights.html:',len(h.encode()),'bytes')
 b=(P/'board.template.html').read_text()
 for k,v in {'CSS':(P/'style.css').read_text(),'DATA':(P/'data/schedule.json').read_text().replace('</','<\\/'),'ENGINE':(P/'engine.js').read_text(),'BOARD':(P/'board.js').read_text(),'FITCSS':(P/'sheet-viewer.css').read_text(),'FITJS':(P/'sheet-viewer.js').read_text()}.items():b=b.replace('__'+k+'__',v)
 (P/'board.html').write_text(b);(P/'dist/board.html').write_text(b)
+(P/'schedule.html').write_text(b);(P/'dist/schedule.html').write_text(b)
 
 u=(P/'hub.template.html').read_text().replace('__HUBCSS__',(P/'hub.css').read_text()).replace('__HUBJS__',(P/'hub.js').read_text())
 (P/'index.html').write_text(u);(P/'dist/index.html').write_text(u)
