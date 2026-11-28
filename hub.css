@@ -38,3 +38,18 @@
 .hero-foot{color:#9cc7d4}
 @media(max-width:700px){.hub-hero{background-image:linear-gradient(180deg,#08182ad9 0%,#08182ab8 55%,#08182a8c 100%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(180deg,#08182ad9 0%,#08182ab8 55%,#08182a8c 100%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-size:auto,cover;background-position:0 0,68% 50%}.hero-orbit{opacity:.18}.hero-description,.hero-foot{text-shadow:0 1px 8px #04101c,0 0 2px #04101c}}
 .hero-content h1 span{background:linear-gradient(100deg,#d8fff4,#aee4ff);background-clip:text;-webkit-background-clip:text}
+
+/* 상단 재배치: 카피는 위, 설명·버튼은 아래, 가운데는 사진이 보이도록 */
+.hub-hero{min-height:560px;display:flex;background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 20%,#08182a26 40%,#08182a1a 58%,#08182acc 78%,#08182af5 100%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 20%,#08182a26 40%,#08182a1a 58%,#08182acc 78%,#08182af5 100%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-size:auto,cover;background-position:0 0,60% 52%}
+.hub-hero:before{opacity:.18}
+.hero-orbit{display:none}
+.hero-content{width:100%;display:flex;flex-direction:column;padding:36px 44px 28px}
+.hero-content h1{margin-bottom:auto;padding-bottom:24px}
+.hero-content h1 br{display:none}
+.hero-content h1 span{margin-left:.3em}
+.hero-description{margin:0 0 18px;max-width:640px}
+.hero-description br{display:none}
+.hero-foot{margin-top:18px}
+@media(min-width:1600px){.hub-hero{min-height:620px}}
+@media(max-width:1200px){.hub-hero{min-height:540px}.hero-content{padding:30px 32px 24px}.hero-content h1 br{display:inline}.hero-content h1 span{margin-left:0}}
+@media(max-width:700px){.hub-hero{min-height:600px;background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 26%,#08182a1f 42%,#08182a1a 52%,#08182ad9 70%,#08182af7 100%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 26%,#08182a1f 42%,#08182a1a 52%,#08182ad9 70%,#08182af7 100%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-size:auto,cover;background-position:0 0,66% 50%}.hero-content{padding:26px 22px 20px}.hero-content h1{font-size:34px}.hero-description{font-size:13.5px;line-height:1.75;margin-bottom:14px}.hero-description br{display:inline}.hero-buttons .btn-primary,.hero-buttons .btn-glass{flex:1;text-align:center;padding:12px 10px}.hero-foot{margin-top:14px;gap:16px}}
