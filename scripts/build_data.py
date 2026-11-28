@@ -141,6 +141,8 @@ for s in D['shifts']:
    rows.append(row)
 # Existing enriched file retains shift data, while every assignment gets explicit effective rules.
 OUT={'schemaVersion':2,'title':'EY Catering · 작업 스케줄','updatedAt':'2026-11-27','validFrom':START,'validTo':END,'timezone':'Asia/Seoul','cabins':[{'id':'EY','name':'EY CLASS','available':True},{'id':'FIRST','name':'FIRST CLASS','available':False},{'id':'PR','name':'PR CLASS','available':False}],'shifts':D['shifts'],'rows':rows,'sources':SOURCES,'dateCorrections':fixes,'rulesNote':'오전·스낵 당일; 13시조의 저녁 작업 이후 다음 날 구간은 오후편까지 익일; 심야조 전체 익일. 복편 날짜는 원표의 한국 출발 왕복 작업 기준일이며 실제 해외 출발일이 아님.'}
+from apply_corrections import apply
+OUT = apply(OUT)
 (P/'data/schedule.json').write_text(json.dumps(OUT,ensure_ascii=False,indent=2))
 (P/'data/date-corrections.json').write_text(json.dumps(fixes,ensure_ascii=False,indent=2))
 for s in OUT['shifts']:

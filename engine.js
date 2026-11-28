@@ -14,14 +14,17 @@ function operation(r,date,data){
  const selected=rs.filter(x=>(sourceRank[data.sources[x.source]?.level]||0)===best);
  const excludes=selected.some(x=>(x.excluded||[]).includes(date));
  const ds=[...new Set(selected.flatMap(x=>[...x.days]))].sort().join('');
- const active=!excludes&&ds.includes(String(weekday(date)));
+ let active=!excludes&&ds.includes(String(weekday(date)));
  const level=data.sources[selected[0].source]?.level||'unverified';
+ // An aggregate without an effective-date schedule cannot prove non-operation.
+ if(level==='aggregate'&&!active)return {days:null,active:null,status:'unverified',label:'확인 필요',level,sources:[...new Set(selected.map(x=>x.source))],note:'잠정 집계의 누락 요일은 비운항으로 확정하지 않습니다. 적용기간별 시간표 확인 필요.'};
  const status=excludes||!ds?'cancelled':active?'scheduled':'offday';
  return {days:ds,active,status,label:status==='cancelled'?'비운항':status==='offday'?'요일 미해당':level==='official'?'운항 대상':level==='aggregate'?'잠정 대상':'운항 대상',level,sources:[...new Set(selected.map(x=>x.source))],note:[...new Set(selected.map(x=>x.note).filter(Boolean))].join(' / '),excluded:excludes};
 }
 function resolve(r,workDate,data){
  const date=addDays(workDate,r.departureDayOffset);
- const number=r.airline==='OZ'&&date<'2026-12-17'?r.flt:r.ke;
+ const override=(r.numberRules||[]).find(x=>date>=x.fromDate&&date<=x.toDate);
+ const number=override?override.flight:r.airline==='OZ'&&date<'2026-12-17'?r.flt:r.ke;
  const op=operation(r,date,data);
  return {...r,workDate,departureDate:date,departureWeekday:weekday(date),flight:number+(r.tag||''),op,daysLabel:weekText(op.days),actualDepartureDate:r.departureDateBasis==='paired_outbound'?null:date};
 }

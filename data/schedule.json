@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "title": "EY Catering · 작업 스케줄",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "validFrom": "2026-12-04",
   "validTo": "2027-03-27",
   "timezone": "Asia/Seoul",
@@ -3495,25 +3495,9 @@
           "toDate": "2027-03-27",
           "observedStd": "14:30",
           "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
-        {
-          "days": "1234567",
-          "source": "mapper-17",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "14:30",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
         }
       ],
       "workRules": [
-        {
-          "days": "1234567",
-          "source": "mapper-17",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "14:30",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
         {
           "days": "1234567",
           "source": "mapper-17",
@@ -4115,29 +4099,55 @@
       "region": "대양주",
       "operatingRules": [
         {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1356",
-          "source": "aggregate-6",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-19"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "13567",
+          "fromDate": "2026-12-20",
+          "toDate": "2027-03-21"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "356",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1356",
-          "source": "aggregate-6",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-19"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "13567",
+          "fromDate": "2026-12-20",
+          "toDate": "2027-03-21"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "356",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1940",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ601",
@@ -4504,43 +4514,62 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "",
-          "source": "suspend272",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "12457",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-15"
         },
         {
-          "days": "12457",
-          "source": "aggregate-47",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "",
+          "fromDate": "2026-12-16",
+          "toDate": "2026-12-16"
+        },
+        {
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "21:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "",
-          "source": "suspend272",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "12457",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-15"
         },
         {
-          "days": "12457",
-          "source": "aggregate-47",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "",
+          "fromDate": "2026-12-16",
+          "toDate": "2026-12-16"
+        },
+        {
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "21:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "2120",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed",
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE047"
+        }
+      ]
     },
     {
       "flt": "OZ106",
@@ -6200,38 +6229,27 @@
       "region": "동남아시아",
       "operatingRules": [
         {
-          "days": "1",
-          "source": "mapper-491",
+          "source": "review-KE491",
+          "note": "날짜별 12/1·8·15·22(화) 일정과 유효기간 대조: 기존 월요일 입력을 화요일로 정정. 왕복 작업에도 같은 한국 출발 기준 적용.",
+          "days": "2",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "17:15",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-23"
         }
       ],
       "workRules": [
         {
-          "days": "1",
-          "source": "mapper-491",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "17:15",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE491",
+          "note": "날짜별 12/1·8·15·22(화) 일정과 유효기간 대조: 기존 월요일 입력을 화요일로 정정. 왕복 작업에도 같은 한국 출발 기준 적용.",
           "days": "2",
-          "source": "aggregate-46",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "17:15",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-23"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "1715",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "492",
@@ -6275,19 +6293,18 @@
       ],
       "workRules": [
         {
-          "days": "1",
-          "source": "mapper-491",
+          "source": "review-KE491",
+          "note": "날짜별 12/1·8·15·22(화) 일정과 유효기간 대조: 기존 월요일 입력을 화요일로 정정. 왕복 작업에도 같은 한국 출발 기준 적용.",
+          "days": "2",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "17:15",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-23"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1715",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ747",
@@ -7714,25 +7731,9 @@
           "toDate": "2027-03-27",
           "observedStd": "14:30",
           "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
-        {
-          "days": "1234567",
-          "source": "mapper-17",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "14:30",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
         }
       ],
       "workRules": [
-        {
-          "days": "1234567",
-          "source": "mapper-17",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "14:30",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
         {
           "days": "1234567",
           "source": "mapper-17",
@@ -8391,29 +8392,55 @@
       "region": "대양주",
       "operatingRules": [
         {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1356",
-          "source": "aggregate-6",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-19"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "13567",
+          "fromDate": "2026-12-20",
+          "toDate": "2027-03-21"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "356",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1356",
-          "source": "aggregate-6",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-19"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "13567",
+          "fromDate": "2026-12-20",
+          "toDate": "2027-03-21"
+        },
+        {
+          "source": "review-KE407",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "356",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1940",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "011",
@@ -8512,29 +8539,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE085",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE085",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1940",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ601",
@@ -8901,43 +8926,62 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "",
-          "source": "suspend272",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "12457",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-15"
         },
         {
-          "days": "12457",
-          "source": "aggregate-47",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "",
+          "fromDate": "2026-12-16",
+          "toDate": "2026-12-16"
+        },
+        {
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "21:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "",
-          "source": "suspend272",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "12457",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-15"
         },
         {
-          "days": "12457",
-          "source": "aggregate-47",
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "",
+          "fromDate": "2026-12-16",
+          "toDate": "2026-12-16"
+        },
+        {
+          "source": "review-OZ272",
+          "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "21:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "2120",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed",
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE047"
+        }
+      ]
     },
     {
       "flt": "OZ204",
@@ -9041,43 +9085,62 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "",
-          "source": "suspend232",
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "13567",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-07"
         },
         {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "1234567",
+          "fromDate": "2026-12-08",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
           "days": "13567",
-          "source": "aggregate-23",
-          "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "22:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "fromDate": "2027-03-03",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "",
-          "source": "suspend232",
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "13567",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-07"
         },
         {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "1234567",
+          "fromDate": "2026-12-08",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
           "days": "13567",
-          "source": "aggregate-23",
-          "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "22:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "fromDate": "2027-03-03",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "2220",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed",
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE051"
+        }
+      ]
     },
     {
       "flt": "075",
@@ -9111,38 +9174,55 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "1356",
-          "source": "mapper-75",
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:45",
-          "note": "2026년 10월 25~26일 이후 유효한 온라인 시간표. 최종 현장 확인 필요."
+          "toDate": "2027-01-02"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "134567",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-11"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-12",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "1356",
-          "source": "mapper-75",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:45",
-          "note": "2026년 10월 25~26일 이후 유효한 온라인 시간표. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1234567",
-          "source": "aggregate-53",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:55",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-02"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "134567",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-11"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-12",
+          "toDate": "2027-03-27"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "2255",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "085",
@@ -9176,29 +9256,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE085",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE085",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "19:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1940",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "053",
@@ -9358,43 +9436,62 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "",
-          "source": "suspend232",
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "13567",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-07"
         },
         {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "1234567",
+          "fromDate": "2026-12-08",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
           "days": "13567",
-          "source": "aggregate-23",
-          "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "22:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "fromDate": "2027-03-03",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "",
-          "source": "suspend232",
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "13567",
           "fromDate": "2026-12-04",
-          "toDate": "2026-12-16",
-          "note": "원표에는 작업편으로 남아 있으나 공식 공지상 비운항. 현장 대상 유지 여부 확인 필요."
+          "toDate": "2026-12-07"
         },
         {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+          "days": "1234567",
+          "fromDate": "2026-12-08",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-OZ232",
+          "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
           "days": "13567",
-          "source": "aggregate-23",
-          "fromDate": "2026-12-17",
-          "toDate": "2027-03-27",
-          "observedStd": "22:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값. 구 OZ 노선 비운항 공지와 통합 KE 재개 여부 현장 확인 필요."
+          "fromDate": "2027-03-03",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "2220",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed",
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE051"
+        }
+      ]
     },
     {
       "flt": "075",
@@ -9428,38 +9525,55 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "1356",
-          "source": "mapper-75",
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:45",
-          "note": "2026년 10월 25~26일 이후 유효한 온라인 시간표. 최종 현장 확인 필요."
+          "toDate": "2027-01-02"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "134567",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-11"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-12",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "1356",
-          "source": "mapper-75",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:45",
-          "note": "2026년 10월 25~26일 이후 유효한 온라인 시간표. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1234567",
-          "source": "aggregate-53",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "22:55",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-02"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "134567",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-11"
+        },
+        {
+          "source": "review-KE075",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-12",
+          "toDate": "2027-03-27"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "2255",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ174",
@@ -10216,29 +10330,27 @@
       "region": "일본",
       "operatingRules": [
         {
+          "source": "review-KE2193",
+          "note": "아오모리 월·수 비운항은 유효기간 시간표 및 날짜별 일정으로 확인. 검증되지 않은 이후 기간은 확정하지 않음.",
           "days": "24567",
-          "source": "aggregate-3",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:05",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-02-05"
         }
       ],
       "workRules": [
         {
+          "source": "review-KE2193",
+          "note": "아오모리 월·수 비운항은 유효기간 시간표 및 날짜별 일정으로 확인. 검증되지 않은 이후 기간은 확정하지 않음.",
           "days": "24567",
-          "source": "aggregate-3",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:05",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-02-05"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1005",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "2194",
@@ -10273,19 +10385,18 @@
       "operatingRules": [],
       "workRules": [
         {
+          "source": "review-KE2193",
+          "note": "아오모리 월·수 비운항은 유효기간 시간표 및 날짜별 일정으로 확인. 검증되지 않은 이후 기간은 확정하지 않음.",
           "days": "24567",
-          "source": "aggregate-3",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:05",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-02-05"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1005",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "769",
@@ -10908,29 +11019,55 @@
       "region": "대양주",
       "operatingRules": [
         {
-          "days": "357",
-          "source": "aggregate-36",
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-17"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "357",
+          "fromDate": "2026-12-18",
+          "toDate": "2027-03-14"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
+          "fromDate": "2027-03-15",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "357",
-          "source": "aggregate-36",
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-17"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "357",
+          "fromDate": "2026-12-18",
+          "toDate": "2027-03-14"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
+          "fromDate": "2027-03-15",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0800",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "033",
@@ -10964,29 +11101,97 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "34",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-07"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-11",
+          "toDate": "2027-01-17"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2467",
+          "fromDate": "2027-01-19",
+          "toDate": "2027-01-31"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1356",
+          "fromDate": "2027-02-01",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-03-02",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "34",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-07"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-11",
+          "toDate": "2027-01-17"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2467",
+          "fromDate": "2027-01-19",
+          "toDate": "2027-01-31"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1356",
+          "fromDate": "2027-02-01",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-03-02",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0845",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ222",
@@ -11108,29 +11313,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-7",
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "09:10",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-7",
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "09:10",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0910",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "437",
@@ -11220,29 +11465,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE081",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE081",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1000",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "093",
@@ -11276,29 +11519,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-24",
+          "source": "review-KE093",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:15",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-24",
+          "source": "review-KE093",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:15",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1015",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "031",
@@ -11397,29 +11638,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-54",
+          "source": "review-KE077",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-54",
+          "source": "review-KE077",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1020",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "035",
@@ -11453,29 +11692,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:35",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:35",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1035",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "037",
@@ -11509,29 +11788,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-44",
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1267",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "12345",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-15"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-16",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-44",
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1267",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "12345",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-15"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-16",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1040",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ202",
@@ -11882,29 +12201,55 @@
       "region": "대양주",
       "operatingRules": [
         {
-          "days": "357",
-          "source": "aggregate-36",
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-17"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "357",
+          "fromDate": "2026-12-18",
+          "toDate": "2027-03-14"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
+          "fromDate": "2027-03-15",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "357",
-          "source": "aggregate-36",
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2026-12-17"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "357",
+          "fromDate": "2026-12-18",
+          "toDate": "2027-03-14"
+        },
+        {
+          "source": "review-KE409",
+          "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+          "days": "",
+          "fromDate": "2027-03-15",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0800",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "441",
@@ -11994,29 +12339,97 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "34",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-07"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-11",
+          "toDate": "2027-01-17"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2467",
+          "fromDate": "2027-01-19",
+          "toDate": "2027-01-31"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1356",
+          "fromDate": "2027-02-01",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-03-02",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "34",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-07"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-11",
+          "toDate": "2027-01-17"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2467",
+          "fromDate": "2027-01-19",
+          "toDate": "2027-01-31"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1356",
+          "fromDate": "2027-02-01",
+          "toDate": "2027-03-01"
+        },
+        {
+          "source": "review-KE033",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-03-02",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0845",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ222",
@@ -12138,29 +12551,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-7",
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "09:10",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-7",
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "09:10",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE091",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0910",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ729",
@@ -12446,29 +12899,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE081",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-25",
+          "source": "review-KE081",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:00",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1000",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "093",
@@ -12502,29 +12953,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-24",
+          "source": "review-KE093",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:15",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-24",
+          "source": "review-KE093",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:15",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1015",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "031",
@@ -12623,29 +13072,27 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-54",
+          "source": "review-KE077",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-54",
+          "source": "review-KE077",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:20",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1020",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "035",
@@ -12679,29 +13126,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:35",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-4",
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:35",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-04"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "source": "review-KE035",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1035",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "037",
@@ -12735,29 +13222,69 @@
       "region": "미주",
       "operatingRules": [
         {
-          "days": "3456",
-          "source": "aggregate-44",
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1267",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "12345",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-15"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-16",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "3456",
-          "source": "aggregate-44",
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "10:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-01-03"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1267",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-10"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "12345",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-15"
+        },
+        {
+          "source": "review-KE037",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
+          "fromDate": "2027-01-16",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1040",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "457",
@@ -12964,54 +13491,27 @@
       "region": "남아시아",
       "operatingRules": [
         {
-          "days": "26",
-          "source": "mapper-695",
+          "source": "review-KE695",
+          "note": "FlyTeam OAG 동계 유효기간 2026-11-06~2027-03-26: 화·금. 기존 화·토는 다른 시즌 자료여서 정정.",
+          "days": "25",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
-        {
-          "days": "26",
-          "source": "mapper-695",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-26"
         }
       ],
       "workRules": [
         {
-          "days": "26",
-          "source": "mapper-695",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
-        {
-          "days": "26",
-          "source": "mapper-695",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE695",
+          "note": "FlyTeam OAG 동계 유효기간 2026-11-06~2027-03-26: 화·금. 기존 화·토는 다른 시즌 자료여서 정정.",
           "days": "25",
-          "source": "aggregate-32",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "12:30",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-26"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "1230",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "696",
@@ -13055,27 +13555,18 @@
       ],
       "workRules": [
         {
-          "days": "26",
-          "source": "mapper-695",
+          "source": "review-KE695",
+          "note": "FlyTeam OAG 동계 유효기간 2026-11-06~2027-03-26: 화·금. 기존 화·토는 다른 시즌 자료여서 정정.",
+          "days": "25",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        },
-        {
-          "days": "26",
-          "source": "mapper-695",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "13:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-26"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1230",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "OZ132",
@@ -13293,46 +13784,41 @@
       "region": "일본",
       "operatingRules": [
         {
-          "days": "246",
-          "source": "mapper-2189",
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
+          "days": "1357",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "07:50",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-26"
+        },
+        {
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
+          "days": "246",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "246",
-          "source": "mapper-2189",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "07:50",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
           "days": "1357",
-          "source": "aggregate-29",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "07:25",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-26"
         },
         {
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
           "days": "246",
-          "source": "aggregate-29",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "07:50",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "0725",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "2190",
@@ -13367,19 +13853,25 @@
       "operatingRules": [],
       "workRules": [
         {
-          "days": "246",
-          "source": "mapper-2189",
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
+          "days": "1357",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "07:50",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-26"
+        },
+        {
+          "source": "review-KE2189",
+          "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
+          "days": "246",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0725",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "787",
@@ -13586,46 +14078,41 @@
       "region": "일본",
       "operatingRules": [
         {
-          "days": "357",
-          "source": "mapper-2185",
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2346",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-23"
+        },
+        {
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "346",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "357",
-          "source": "mapper-2185",
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2346",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
-          "days": "3",
-          "source": "aggregate-43",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:30",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-23"
         },
         {
-          "days": "246",
-          "source": "aggregate-43",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "09:05",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "346",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "0800",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "2186",
@@ -13660,19 +14147,25 @@
       "operatingRules": [],
       "workRules": [
         {
-          "days": "357",
-          "source": "mapper-2185",
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "2346",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:00",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-23"
+        },
+        {
+          "source": "review-KE2185",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "346",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "0800",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "2191",
@@ -15322,38 +15815,27 @@
       "region": "일본",
       "operatingRules": [
         {
-          "days": "357",
-          "source": "mapper-2179",
+          "source": "review-KE2179",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "workRules": [
         {
-          "days": "357",
-          "source": "mapper-2179",
-          "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
-        }
-      ],
-      "weekdayEvidenceConflict": true,
-      "alternativeObservations": [
-        {
+          "source": "review-KE2179",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
           "days": "1234567",
-          "source": "aggregate-30",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "14:40",
-          "note": "W26 집계 자료. 개별 적용기간 미제공; 공식 확인 전 잠정값."
+          "toDate": "2027-03-27"
         }
       ],
+      "weekdayEvidenceConflict": false,
+      "alternativeObservations": [],
       "originalStd": "1440",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     },
     {
       "flt": "2180",
@@ -15397,19 +15879,18 @@
       ],
       "workRules": [
         {
-          "days": "357",
-          "source": "mapper-2179",
+          "source": "review-KE2179",
+          "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+          "days": "1234567",
           "fromDate": "2026-12-04",
-          "toDate": "2027-03-27",
-          "observedStd": "08:45",
-          "note": "온라인 시간표의 유효기간을 대조. 최종 현장 확인 필요."
+          "toDate": "2027-03-27"
         }
       ],
       "weekdayEvidenceConflict": false,
       "alternativeObservations": [],
       "originalStd": "1440",
       "photo": null,
-      "weekdayStatus": "recorded"
+      "weekdayStatus": "reviewed"
     }
   ],
   "sources": {
@@ -16252,6 +16733,120 @@
       "url": "https://info.flightmapper.net/flight/Korean_Air_KE_401",
       "retrieved": "2026-11-27",
       "level": "online"
+    },
+    "review-KE033": {
+      "title": "KE033 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE33",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE035": {
+      "title": "KE035 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE35",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE091": {
+      "title": "KE091 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE91",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE037": {
+      "title": "KE037 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE37",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE077": {
+      "title": "KE077 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE77",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE081": {
+      "title": "KE081 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE81",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE085": {
+      "title": "KE085 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE85",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE093": {
+      "title": "KE093 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE93",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE075": {
+      "title": "KE075 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE75",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE407": {
+      "title": "KE407 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE407",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE409": {
+      "title": "KE409 적용기간별 시간표 재검증",
+      "url": "https://www.koreanair.com/contents/promotion/list/2026/mel2026?pageNum=1",
+      "retrieved": "2026-11-28",
+      "level": "official"
+    },
+    "review-KE491": {
+      "title": "KE491 적용기간별 시간표 재검증",
+      "url": "https://www.flight.info/KE491",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE2189": {
+      "title": "KE2189 적용기간별 시간표 재검증",
+      "url": "https://www.flight.info/KE2189",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE2185": {
+      "title": "KE2185 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE2185",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE2179": {
+      "title": "KE2179 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE2179",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE695": {
+      "title": "KE695 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE695",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-KE2193": {
+      "title": "KE2193 적용기간별 시간표 재검증",
+      "url": "https://www.flight.info/KE2193",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-OZ272": {
+      "title": "OZ272 적용기간별 시간표 재검증",
+      "url": "https://www.aeroroutes.com/eng/260917-keoznw26sea",
+      "retrieved": "2026-11-28",
+      "level": "online"
+    },
+    "review-OZ232": {
+      "title": "OZ232 적용기간별 시간표 재검증",
+      "url": "https://flyteam.jp/en/flightnumber/KE51",
+      "retrieved": "2026-11-28",
+      "level": "online"
     }
   },
   "dateCorrections": [
@@ -16375,5 +16970,6 @@
       "correctOffset": 1
     }
   ],
-  "rulesNote": "오전·스낵 당일; 13시조의 저녁 작업 이후 다음 날 구간은 오후편까지 익일; 심야조 전체 익일. 복편 날짜는 원표의 한국 출발 왕복 작업 기준일이며 실제 해외 출발일이 아님."
+  "rulesNote": "오전·스낵 당일; 13시조의 저녁 작업 이후 다음 날 구간은 오후편까지 익일; 심야조 전체 익일. 복편 날짜는 원표의 한국 출발 왕복 작업 기준일이며 실제 해외 출발일이 아님.",
+  "reviewRevision": "2026-11-28-flight-audit-1"
 }

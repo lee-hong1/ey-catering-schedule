@@ -1,0 +1,473 @@
+{
+  "revision": "2026-11-28-flight-audit-1",
+  "reviewedAt": "2026-11-28",
+  "flights": {
+    "KE033": {
+      "source": "review-KE033",
+      "evidence": {
+        "title": "KE033 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE33",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-01-03"
+        },
+        {
+          "days": "34",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-07"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-01-11",
+          "toDate": "2027-01-17"
+        },
+        {
+          "days": "2467",
+          "fromDate": "2027-01-19",
+          "toDate": "2027-01-31"
+        },
+        {
+          "days": "1356",
+          "fromDate": "2027-02-01",
+          "toDate": "2027-03-01"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-03-02",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE035": {
+      "source": "review-KE035",
+      "evidence": {
+        "title": "KE035 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE35",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-01-04"
+        },
+        {
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE091": {
+      "source": "review-KE091",
+      "evidence": {
+        "title": "KE091 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE91",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-01-04"
+        },
+        {
+          "days": "27",
+          "fromDate": "2027-01-05",
+          "toDate": "2027-01-10"
+        },
+        {
+          "days": "123456",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-16"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-01-17",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE037": {
+      "source": "review-KE037",
+      "evidence": {
+        "title": "KE037 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE37",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-01-03"
+        },
+        {
+          "days": "1267",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-10"
+        },
+        {
+          "days": "12345",
+          "fromDate": "2027-01-06",
+          "toDate": "2027-01-15"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-01-16",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE077": {
+      "source": "review-KE077",
+      "evidence": {
+        "title": "KE077 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE77",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE081": {
+      "source": "review-KE081",
+      "evidence": {
+        "title": "KE081 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE81",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE085": {
+      "source": "review-KE085",
+      "evidence": {
+        "title": "KE085 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE85",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE093": {
+      "source": "review-KE093",
+      "evidence": {
+        "title": "KE093 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE93",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE075": {
+      "source": "review-KE075",
+      "evidence": {
+        "title": "KE075 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE75",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-01-02"
+        },
+        {
+          "days": "134567",
+          "fromDate": "2027-01-04",
+          "toDate": "2027-01-11"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2027-01-12",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE407": {
+      "source": "review-KE407",
+      "evidence": {
+        "title": "KE407 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE407",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1356",
+          "fromDate": "2026-12-04",
+          "toDate": "2026-12-19"
+        },
+        {
+          "days": "13567",
+          "fromDate": "2026-12-20",
+          "toDate": "2027-03-21"
+        },
+        {
+          "days": "356",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE409": {
+      "source": "review-KE409",
+      "evidence": {
+        "title": "KE409 적용기간별 시간표 재검증",
+        "url": "https://www.koreanair.com/contents/promotion/list/2026/mel2026?pageNum=1",
+        "retrieved": "2026-11-28",
+        "level": "official"
+      },
+      "note": "대한항공 공식: 2026-12-18~2027-03-14 수·금·일 운항. 취항 전 및 계절 운항 종료 후 비대상.",
+      "rules": [
+        {
+          "days": "",
+          "fromDate": "2026-12-04",
+          "toDate": "2026-12-17"
+        },
+        {
+          "days": "357",
+          "fromDate": "2026-12-18",
+          "toDate": "2027-03-14"
+        },
+        {
+          "days": "",
+          "fromDate": "2027-03-15",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE491": {
+      "source": "review-KE491",
+      "evidence": {
+        "title": "KE491 적용기간별 시간표 재검증",
+        "url": "https://www.flight.info/KE491",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "날짜별 12/1·8·15·22(화) 일정과 유효기간 대조: 기존 월요일 입력을 화요일로 정정. 왕복 작업에도 같은 한국 출발 기준 적용.",
+      "rules": [
+        {
+          "days": "2",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-23"
+        }
+      ]
+    },
+    "KE2189": {
+      "source": "review-KE2189",
+      "evidence": {
+        "title": "KE2189 적용기간별 시간표 재검증",
+        "url": "https://www.flight.info/KE2189",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "동계 시간표 두 행 합산: 월수금일 07:25 및 화목토 07:50로 매일 운항. 원표 작업 STD는 보존하며 실제 운항 시각은 요일별 차이 있음.",
+      "rules": [
+        {
+          "days": "1357",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-26"
+        },
+        {
+          "days": "246",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE2185": {
+      "source": "review-KE2185",
+      "evidence": {
+        "title": "KE2185 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE2185",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "2346",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-23"
+        },
+        {
+          "days": "346",
+          "fromDate": "2027-03-24",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE2179": {
+      "source": "review-KE2179",
+      "evidence": {
+        "title": "KE2179 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE2179",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "2026-11-28 재검증: 적용기간별 운항 요일. 작업 배정·밀 차수 및 현장 작업 기준 STD는 원표를 보존.",
+      "rules": [
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27"
+        }
+      ]
+    },
+    "KE695": {
+      "source": "review-KE695",
+      "evidence": {
+        "title": "KE695 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE695",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "FlyTeam OAG 동계 유효기간 2026-11-06~2027-03-26: 화·금. 기존 화·토는 다른 시즌 자료여서 정정.",
+      "rules": [
+        {
+          "days": "25",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-26"
+        }
+      ]
+    },
+    "KE2193": {
+      "source": "review-KE2193",
+      "evidence": {
+        "title": "KE2193 적용기간별 시간표 재검증",
+        "url": "https://www.flight.info/KE2193",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "아오모리 월·수 비운항은 유효기간 시간표 및 날짜별 일정으로 확인. 검증되지 않은 이후 기간은 확정하지 않음.",
+      "rules": [
+        {
+          "days": "24567",
+          "fromDate": "2026-12-04",
+          "toDate": "2027-02-05"
+        }
+      ]
+    },
+    "OZ272": {
+      "source": "review-OZ272",
+      "evidence": {
+        "title": "OZ272 적용기간별 시간표 재검증",
+        "url": "https://www.aeroroutes.com/eng/260917-keoznw26sea",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "OZ272 비운항은 노선 전체 중단이 아닌 KE047 대체 운항. 10/12~12/15 월화목금일, 12/16 비운항, 12/17부터 매일. 원표 작업과 변경 전 편명은 보존.",
+      "rules": [
+        {
+          "days": "12457",
+          "fromDate": "2026-12-04",
+          "toDate": "2026-12-15"
+        },
+        {
+          "days": "",
+          "fromDate": "2026-12-16",
+          "toDate": "2026-12-16"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-17",
+          "toDate": "2027-03-27"
+        }
+      ],
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE047"
+        }
+      ]
+    },
+    "OZ232": {
+      "source": "review-OZ232",
+      "evidence": {
+        "title": "OZ232 적용기간별 시간표 재검증",
+        "url": "https://flyteam.jp/en/flightnumber/KE51",
+        "retrieved": "2026-11-28",
+        "level": "online"
+      },
+      "note": "OZ232 비운항 공지와 별개로 KE051 대체 운항 시간표 확인. 12/8부터 2027/3/1까지 매일, 그 전 월수금토일. 원표 기내식 작업을 누락하지 않음.",
+      "rules": [
+        {
+          "days": "13567",
+          "fromDate": "2026-12-04",
+          "toDate": "2026-12-07"
+        },
+        {
+          "days": "1234567",
+          "fromDate": "2026-12-08",
+          "toDate": "2027-03-01"
+        },
+        {
+          "days": "13567",
+          "fromDate": "2027-03-03",
+          "toDate": "2027-03-27"
+        }
+      ],
+      "numberRules": [
+        {
+          "fromDate": "2026-12-04",
+          "toDate": "2027-03-27",
+          "flight": "KE051"
+        }
+      ]
+    }
+  }
+}
