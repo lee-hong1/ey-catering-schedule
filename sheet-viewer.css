@@ -19,3 +19,18 @@
 .night-hour .night-table thead th{width:var(--hour-column,190px);height:46px;font-size:19px}.night-hour .night-table thead th:first-child{width:160px}.night-hour .night-cell-items{display:grid;grid-template-columns:repeat(var(--hour-lanes,2),minmax(0,1fr));gap:3px;align-items:stretch}.night-hour .assignment-chip.night-flight{min-height:58px;margin:0;padding:5px 2px;display:flex;flex-direction:column;justify-content:center;gap:1px}.night-hour .night-flight b{font-size:23px;flex-basis:auto;line-height:1.05}.night-hour .night-destination{font-size:14px;margin-top:1px;line-height:1.2}.night-hour .night-task-meta{font-size:13px;margin-top:1px;line-height:1.1}.night-hour .night-flight .chip-former{font-size:11px}.night-hour .night-region>b{font-size:23px}.night-hour .night-region>strong{font-size:28px}.night-hour .night-caption{font-size:15px}
 
 .night-hour .night-table thead th{font-size:25px;font-weight:750}.night-hour .night-table thead th:first-child{font-size:20px}
+
+/* A flight is one self-contained grid; generic meal-chip flex rules must not split its fields. */
+.night-paper .night-cell-items{min-width:0;align-items:stretch}
+.night-paper .assignment-chip.night-flight{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-auto-rows:min-content;align-content:center;justify-content:stretch;align-items:center;justify-items:stretch;gap:3px;height:auto;min-height:90px;margin:0 0 4px;padding:7px 5px;overflow:visible;white-space:normal}
+.night-paper .assignment-chip.night-flight>*{position:static;display:block;flex:none;min-width:0;max-width:100%;width:100%;height:auto;margin:0;transform:none;text-align:center}
+.night-paper .assignment-chip.night-flight b{font-size:22px;line-height:1.2;letter-spacing:-.035em;white-space:nowrap}
+.night-paper .assignment-chip.night-flight .chip-former{font-size:12px;line-height:1.3;color:#a34369;white-space:nowrap}
+.night-paper .assignment-chip.night-flight .night-destination{font-size:14px;line-height:1.35;color:#167b86;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+.night-paper .assignment-chip.night-flight .night-task-meta{font-size:13px;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.night-paper .night-caption{height:auto;min-height:32px;white-space:normal;overflow-wrap:anywhere}
+.night-hour .night-cell-items{gap:5px}
+.night-paper .night-cell{padding:5px;vertical-align:middle;height:auto}
+
+.night-paper:not(.night-hour) .night-table thead th:not(:first-child){width:136px}
+.night-paper .assignment-chip.night-flight .night-task-meta{color:#4d657b}
