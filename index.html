@@ -28,6 +28,16 @@
 @keyframes hero-sweep{0%,15%{transform:translateX(-160%) skewX(-12deg)}65%,100%{transform:translateX(330%) skewX(-12deg)}}
 @keyframes btn-sweep{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
 @keyframes card-sweep{0%,10%{transform:translateX(-180%) skewX(-14deg)}50%,100%{transform:translateX(330%) skewX(-14deg)}}
+
+/* 랜딩 상단 배경: 기내식 작업장 사진 + 카피·버튼 가독성용 오버레이 */
+.hub-hero{background-color:#0b1a2b;background-image:linear-gradient(90deg,#08182a 0%,#0a1c2ff2 30%,#0c2135c2 50%,#0d23384d 72%,#0d233826 100%),linear-gradient(0deg,#08182acc 0%,#08182a00 38%),radial-gradient(ellipse at 20% 50%,#2fd3c31f,transparent 60%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(90deg,#08182a 0%,#0a1c2ff2 30%,#0c2135c2 50%,#0d23384d 72%,#0d233826 100%),linear-gradient(0deg,#08182acc 0%,#08182a00 38%),radial-gradient(ellipse at 20% 50%,#2fd3c31f,transparent 60%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-size:auto,auto,auto,cover;background-position:0 0,0 0,0 0,72% 58%;background-repeat:no-repeat}
+.hub-hero:before{opacity:.45}
+.hero-orbit{opacity:.32}
+.hero-description{color:#d2e1ec;text-shadow:0 1px 10px #04101c}
+.hero-content h1{text-shadow:0 2px 18px #04101cd9,0 0 18px #7fe9ff33}
+.hero-foot{color:#9cc7d4}
+@media(max-width:700px){.hub-hero{background-image:linear-gradient(180deg,#08182ad9 0%,#08182ab8 55%,#08182a8c 100%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(180deg,#08182ad9 0%,#08182ab8 55%,#08182a8c 100%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-size:auto,cover;background-position:0 0,68% 50%}.hero-orbit{opacity:.18}.hero-description,.hero-foot{text-shadow:0 1px 8px #04101c,0 0 2px #04101c}}
+.hero-content h1 span{background:linear-gradient(100deg,#d8fff4,#aee4ff);background-clip:text;-webkit-background-clip:text}
 </style><script>if(location.hash.startsWith('#view='))location.replace('flights.html'+location.hash)</script></head><body>
 <aside class="hub-sidebar"><a class="hub-brand" href="index.html"><span class="brand-mark">✦</span><b>EXPERT<small>CATERING HUB</small></b></a><span class="nav-label">YOUR WORKSPACE</span><nav><a class="selected" href="#home" data-page="home"><span>⌂</span>워크스페이스</a><a href="schedule.html?mode=date"><span>▦</span>작업 스케줄</a><a href="flights.html#view=all"><span>✈</span>작업편 정보</a><a href="#setting" data-page="setting"><span>◫</span>기내식 세팅</a><a href="#team" data-page="team"><span>☷</span>업무 분담</a><a href="#education" data-page="education"><span>◈</span>교육 센터</a></nav><div class="sidebar-bottom"><span class="mini-mark">✦</span><strong>준비의 기준을 높이다.</strong><p>EXPERT CATERING HUB<br>현장의 모든 준비를 한곳에.</p><small>OPERATIONS WORKSPACE</small></div></aside>
 <div class="hub-shell"><header class="hub-top"><span>OPERATIONS WORKSPACE</span><span class="top-date" id="hub-clock"></span><a class="mobile-brand" href="#home">EXPERT CATERING HUB</a><a class="top-schedule" href="schedule.html?mode=date">스케줄 열기</a></header>
