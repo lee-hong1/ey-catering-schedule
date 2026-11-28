@@ -62,3 +62,13 @@
 @keyframes hero-photo-cycle{0%,40%{opacity:1;transform:scale(1)}50%,90%{opacity:0;transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
 @keyframes hero-orbit-cycle{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
 @media(max-width:700px){.hub-hero{background-image:radial-gradient(ellipse at 86% 20%,#35646b80,transparent 55%),radial-gradient(ellipse at 20% 110%,#29577080,transparent 65%)}.hero-photo{background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 26%,#08182a1f 42%,#08182a1a 52%,#08182ad9 70%,#08182af7 100%),url(assets/hero-catering-floor.jpg);background-image:linear-gradient(180deg,#08182af0 0%,#08182ab3 26%,#08182a1f 42%,#08182a1a 52%,#08182ad9 70%,#08182af7 100%),image-set(url(assets/hero-catering-floor.webp) type("image/webp"),url(assets/hero-catering-floor.jpg) type("image/jpeg"));background-position:0 0,66% 50%}@keyframes hero-orbit-cycle{0%,40%{opacity:0}50%,90%{opacity:.5}100%{opacity:0}}}
+
+/* 큰 네온 제목 + 야간조 문구 (상단 사진 위) */
+.hub-title{padding:6px 2px 22px;text-align:left}
+.neon-brand{margin:0;font-size:clamp(34px,4.6vw,68px);line-height:1.05;font-weight:800;letter-spacing:.06em;color:#effffb;text-shadow:0 0 4px #fff,0 0 10px #7ff5e4,0 0 22px #2fd3c3,0 0 44px #2fd3c3aa,0 0 80px #3aa7ff66;animation:brand-neon 5s ease-in-out infinite}
+.neon-sub{margin:10px 0 0;font-size:clamp(17px,1.7vw,24px);font-weight:700;letter-spacing:.24em;color:#ffe9f6;text-shadow:0 0 3px #fff,0 0 9px #ff7ad9,0 0 20px #ff4fbf,0 0 40px #b04dff99;animation:sub-neon 3.8s ease-in-out infinite}
+@keyframes brand-neon{0%,100%{text-shadow:0 0 4px #fff,0 0 10px #7ff5e4,0 0 22px #2fd3c3,0 0 44px #2fd3c3aa,0 0 80px #3aa7ff66}50%{text-shadow:0 0 5px #fff,0 0 14px #a8fff1,0 0 30px #2fd3c3,0 0 60px #2fd3c3cc,0 0 110px #3aa7ff88}62%{text-shadow:0 0 4px #fff,0 0 10px #7ff5e4,0 0 22px #2fd3c3,0 0 44px #2fd3c3aa,0 0 80px #3aa7ff66}64%{text-shadow:0 0 2px #fff,0 0 5px #7ff5e488}66%{text-shadow:0 0 5px #fff,0 0 14px #a8fff1,0 0 30px #2fd3c3,0 0 60px #2fd3c3cc,0 0 110px #3aa7ff88}}
+@keyframes sub-neon{0%,100%{opacity:1}48%{opacity:1}50%{opacity:.55}52%{opacity:1}56%{opacity:.7}58%{opacity:1}}
+#hub-home .hub-title{margin:-28px -40px 24px;padding:34px 40px 30px;border-bottom:1px solid #2fd3c333;background:radial-gradient(ellipse at 18% 0%,#1d4a5a66,transparent 60%),#0a1626}
+@media(max-width:1200px){#hub-home .hub-title{margin:-24px -25px 20px;padding:28px 25px 24px}}
+@media(max-width:700px){#hub-home .hub-title{margin:-16px -16px 16px;padding:22px 16px 18px}.neon-brand{font-size:clamp(20px,6.4vw,30px);letter-spacing:.02em;white-space:nowrap}.neon-sub{font-size:15px;letter-spacing:.18em}}
