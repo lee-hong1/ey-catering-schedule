@@ -17,5 +17,5 @@ for k,v in {'CSS':(P/'style.css').read_text(),'DATA':(P/'data/schedule.json').re
 u=(P/'hub.template.html').read_text().replace('__HUBCSS__',(P/'hub.css').read_text()).replace('__HUBJS__',(P/'hub.js').read_text())
 (P/'index.html').write_text(u);(P/'dist/index.html').write_text(u)
 
-for name in ["notice.html", "notice.js"]:
+for name in ["notice.html", "library.html", "notice.js", "room-config.js", "community.css"]:
     shutil.copy2(P/name,P/"dist"/name)
