@@ -67,3 +67,14 @@ body{font-family:"Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;ba
 @media(max-width:900px){#hub-home .hub-title{align-items:flex-start;flex-direction:column;gap:16px}.brand-team{padding:0;border:0;font-size:16px}.brand-title{font-size:34px}#hub-home .hero-content{padding:28px}#hub-home .hero-buttons a{flex:1 1 40%;text-align:center}}
 @media(max-width:700px){#hub-home{margin:16px 14px 100px;padding:18px;border-radius:14px}#hub-home .hub-title{padding:0 0 20px;margin:0 0 18px}.brand-title{font-size:clamp(25px,6.4vw,36px)}.brand-kicker{font-size:11px}.brand-team{font-size:16px}#hub-home .hub-hero{min-height:560px;border-radius:9px}#hub-home .hero-photo{background-position:0 0,66% 50%}#hub-home .hero-content{padding:24px 18px}#hub-home .hero-content h1{font-size:30px}#hub-home .hero-description{font-size:16px}#hub-home .hero-buttons{gap:9px}#hub-home .hero-buttons a{padding:12px 8px;font-size:16px}#hub-home .hero-foot{font-size:10px;gap:8px 16px}#hub-home .hub-footer{font-size:12px;margin-top:18px;padding-top:15px}.hub-top{background:#f8fafb}.mobile-brand{font-family:"Manrope",sans-serif}}
 @media(prefers-reduced-motion:reduce){#hub-home .hub-hero{animation:none}#hub-home .btn-primary:hover,#hub-home .btn-glass:hover{transform:none}}
+
+/* Restore the alternating hero scenes without neon on copy or controls. */
+#hub-home .hub-hero{background:radial-gradient(ellipse at 82% 24%,#315e6880,transparent 60%),#14293f}
+#hub-home .hero-photo{animation:landing-photo-scenes 16s ease-in-out infinite}
+#hub-home .hero-orbit{display:grid;opacity:0;animation:landing-orbit-scenes 16s ease-in-out infinite;pointer-events:none}
+#hub-home .hero-orbit svg{filter:none;stroke:#a6c8d16b}
+#hub-home .hero-orbit>span{color:#bedbd9;text-shadow:none}
+@keyframes landing-photo-scenes{0%,40%{opacity:1;transform:scale(1)}50%,90%{opacity:0;transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
+@keyframes landing-orbit-scenes{0%,40%{opacity:0}50%,90%{opacity:.65}100%{opacity:0}}
+@media(max-width:700px){@keyframes landing-orbit-scenes{0%,40%{opacity:0}50%,90%{opacity:.4}100%{opacity:0}}}
+@media(prefers-reduced-motion:reduce){#hub-home .hero-photo{animation:none;opacity:1;transform:none}#hub-home .hero-orbit{animation:none;display:none}}
