@@ -65,6 +65,7 @@ Deno.serve(async req=>{
    if(action==='comment_edit'&&p.locked&&!admin)fail('댓글 작성이 잠긴 글입니다.',403);await gate('edit',30);await db('board_comments?id=eq.'+c.id,'PATCH',action==='comment_delete'?{deleted_at:new Date().toISOString()}:{body:text(b.body,3000,true),updated_at:new Date().toISOString()});return response({ok:true});
   }
   if(['post_delete','post_restore','pin','lock','resolve','move'].includes(action)){
+   if(action==='post_delete'&&library.includes(p.room)&&!admin)fail('자료실 삭제는 관리자만 가능합니다.',403);
    if(!canManage(p))fail('본인 글 또는 운영자만 관리할 수 있습니다.',403);if(['post_restore','pin','lock','move'].includes(action)&&!admin)fail('운영자 권한이 필요합니다.',403);await gate('manage',40);
    const patch={updated_at:new Date().toISOString()};if(action==='post_delete')patch.deleted_at=new Date().toISOString();if(action==='post_restore')patch.deleted_at=null;if(action==='pin')patch.pinned=!!b.value;if(action==='lock')patch.locked=!!b.value;if(action==='resolve')patch.resolved=!!b.value;if(action==='move'){if(!rooms.includes(b.room))fail('이동할 방을 확인해 주세요.');patch.room=b.room;}
    await db('board_posts?id=eq.'+id,'PATCH',patch);await audit(action,id);return response({ok:true});
