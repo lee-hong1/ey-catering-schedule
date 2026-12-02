@@ -4565,7 +4565,7 @@
       "weekdayStatus": "reviewed",
       "numberRules": [
         {
-          "fromDate": "2026-12-04",
+          "fromDate": "2026-12-17",
           "toDate": "2027-03-27",
           "flight": "KE047"
         }
@@ -8977,7 +8977,7 @@
       "weekdayStatus": "reviewed",
       "numberRules": [
         {
-          "fromDate": "2026-12-04",
+          "fromDate": "2026-12-17",
           "toDate": "2027-03-27",
           "flight": "KE047"
         }
@@ -9136,7 +9136,7 @@
       "weekdayStatus": "reviewed",
       "numberRules": [
         {
-          "fromDate": "2026-12-04",
+          "fromDate": "2026-12-17",
           "toDate": "2027-03-27",
           "flight": "KE051"
         }
@@ -9487,7 +9487,7 @@
       "weekdayStatus": "reviewed",
       "numberRules": [
         {
-          "fromDate": "2026-12-04",
+          "fromDate": "2026-12-17",
           "toDate": "2027-03-27",
           "flight": "KE051"
         }

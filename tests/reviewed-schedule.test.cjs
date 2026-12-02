@@ -26,9 +26,9 @@ test('Vancouver daily December and Melbourne seasonal start/end respect departur
  assert.equal(C.operation(row('407'),'2026-12-20',d).active,true);
 });
 test('replacement KE services are not removed with suspended OZ services',()=>{
- assert.equal(C.resolve(row('OZ232'),'2026-12-04',d).flight,'KE051');
+ assert.equal(C.resolve(row('OZ232'),'2026-12-04',d).flight,'OZ232');
  assert.equal(C.operation(row('OZ232'),'2026-12-10',d).active,true);
- assert.equal(C.resolve(row('OZ272'),'2026-12-04',d).flight,'KE047');
+ assert.equal(C.resolve(row('OZ272'),'2026-12-04',d).flight,'OZ272');
  assert.equal(C.operation(row('OZ272'),'2026-12-16',d).active,false);
  assert.equal(C.operation(row('OZ272'),'2026-12-20',d).active,true);
 });
@@ -61,3 +61,5 @@ test('every row preserves shift/meal identity and valid traceable rule intervals
   }
  }
 });
+
+test("all Asiana numbers switch only on the departure-date boundary",()=>{for(const r of d.rows.filter(r=>r.airline==='OZ')){for(const date of ['2026-12-04','2026-12-15','2026-12-16','2026-12-17']){const x=C.resolve(r,date,d);assert.equal(x.flight,(x.departureDate<'2026-12-17'?r.flt:r.ke)+(r.tag||''));}}});
