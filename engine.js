@@ -1,6 +1,7 @@
 /* All date arithmetic uses calendar dates, independently of the device timezone. */
 (function(root){
 'use strict';
+const todayKorea=(now=new Date())=>new Date(+now+9*60*60*1000).toISOString().slice(0,10);
 const WEEK='월화수목금토일';
 const addDays=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const weekday=s=>new Date(s+'T12:00:00Z').getUTCDay()||7;
@@ -28,6 +29,6 @@ function resolve(r,workDate,data){
  const op=operation(r,date,data);
  return {...r,workDate,departureDate:date,departureWeekday:weekday(date),flight:number+(r.tag||''),op,daysLabel:weekText(op.days),actualDepartureDate:r.departureDateBasis==='paired_outbound'?null:date};
 }
-const core={addDays,weekday,formatTime,weekText,operation,resolve,WEEK};
+const core={todayKorea,addDays,weekday,formatTime,weekText,operation,resolve,WEEK};
 if(typeof module!=='undefined'&&module.exports)module.exports=core;else root.ScheduleCore=core;
 })(typeof window!=='undefined'?window:globalThis);
