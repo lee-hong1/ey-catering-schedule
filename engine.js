@@ -29,6 +29,7 @@ function resolve(r,workDate,data){
  const op=operation(r,date,data);
  return {...r,workDate,departureDate:date,departureWeekday:weekday(date),flight:number+(r.tag||''),op,daysLabel:weekText(op.days),actualDepartureDate:r.departureDateBasis==='paired_outbound'?null:date};
 }
-const core={todayKorea,addDays,weekday,formatTime,weekText,operation,resolve,WEEK};
+const isGimpoJapan=r=>r.route?.org==='GMP'&&r.region==='일본';
+const core={isGimpoJapan,todayKorea,addDays,weekday,formatTime,weekText,operation,resolve,WEEK};
 if(typeof module!=='undefined'&&module.exports)module.exports=core;else root.ScheduleCore=core;
 })(typeof window!=='undefined'?window:globalThis);

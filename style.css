@@ -21,3 +21,6 @@
 
 /* Expert Catering Hub wordmark scales to phone screens. */
 .brand-name{display:grid;gap:2px;font-size:16px;line-height:1.15;letter-spacing:.08em}.brand-name .brand-light{margin-left:0;font-size:11px;letter-spacing:.15em}.footer-brand .brand-name{font-size:13px}@media(max-width:620px){.brand-name{font-size:13px}.brand-name .brand-light{font-size:9px}.global-nav .brand-symbol{font-size:24px;margin-right:8px}}
+
+/* Gimpo departures to Japan: distinguish only the flight number. */
+.flight-button.gimpo-japan,.work-item.gimpo-japan>b,h2.gimpo-japan{color:#6d28d9}

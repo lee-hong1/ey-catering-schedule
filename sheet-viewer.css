@@ -45,3 +45,5 @@
 @keyframes shift-glow{0%{box-shadow:0 0 0 0 #2fd3c3cc,0 0 0 #2fd3c300}45%{box-shadow:0 0 0 5px #2fd3c366,0 0 26px 6px #2fd3c3aa,0 0 50px 12px #6ae8ff55}100%{box-shadow:0 0 0 9px #2fd3c300,0 0 34px 10px #2fd3c388,0 0 70px 20px #6ae8ff33}}
 @keyframes shift-sweep{to{transform:translateX(120%)}}
 @media(prefers-reduced-motion:reduce){.shift-option.launching,.shift-option.launching:after{animation:none}}
+
+.reader-paper .assignment-chip.gimpo-japan>b{color:#6d28d9}
